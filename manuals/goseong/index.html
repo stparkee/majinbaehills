@@ -248,8 +248,8 @@
   }
   .stage figure{margin:0;width:100%;display:flex;align-items:center;justify-content:center;position:relative}
   .stage img{
-    max-height:calc(100vh - 250px);
-    max-height:calc(100dvh - 250px);
+    max-height:max(180px, calc(100vh - 250px));
+    max-height:max(180px, calc(100dvh - 250px));
     width:auto;height:auto;max-width:100%;min-width:0;
     aspect-ratio:16/9;object-fit:contain;
     border-radius:3px;
@@ -448,7 +448,7 @@
     .themer{padding:7px 10px;font-size:.74rem}
     .stage img{
       width:auto;height:auto;max-width:100%;min-width:0;
-      max-height:calc(100vh - 320px);max-height:calc(100dvh - 320px);
+      max-height:max(180px, calc(100vh - 320px));max-height:max(180px, calc(100dvh - 320px));
       aspect-ratio:16/9;object-fit:contain;
     }
     .modes{gap:4px}
