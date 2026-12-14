@@ -1051,42 +1051,6 @@
   }
   .chan .go::after{content:" →"}
 
-  /* ---------- feedback ---------- */
-  .feedback{
-    border-top:1px solid var(--line);
-    background:var(--paper-2);
-    padding-block:clamp(2rem,5vw,2.8rem);
-  }
-  .fb-in{
-    display:flex; align-items:center; justify-content:space-between;
-    gap:1rem; flex-wrap:wrap;
-  }
-  .fb-txt{min-width:0}
-  .fb-txt h2{
-    margin:0;
-    font-family:var(--serif);
-    font-weight:500;
-    font-size:1rem;
-    letter-spacing:-.02em;
-  }
-  .fb-txt p{
-    margin:.2rem 0 0;
-    font-size:.82rem;
-    color:var(--ink-faint);
-  }
-  .fb-btn{
-    display:inline-flex; align-items:center; gap:.45rem;
-    text-decoration:none;
-    border:1px dashed var(--line-strong);
-    border-radius:2px;
-    padding:.6rem .95rem;
-    font-size:.82rem;
-    color:var(--ink-soft);
-    background:var(--card);
-    min-height:44px;
-  }
-  .fb-btn:hover{border-color:var(--oak); color:var(--oak)}
-
   footer.site-foot{
     padding-block:clamp(1.6rem,4vw,2.4rem);
     border-top:1px solid var(--line);
@@ -1730,20 +1694,10 @@
 
 </main>
 
-<section class="feedback" aria-label="시안 피드백">
-  <div class="wrap fb-in">
-    <div class="fb-txt">
-      <h2>이 화면은 첫 시안입니다</h2>
-      <p>사진, 글의 순서, 색감 — 어느 하나도 그대로 두지 않아도 됩니다.</p>
-    </div>
-    <a class="fb-btn" href="prompt:박목수의건축여행 홈페이지 시안에서 수정하고 싶은 부분 있어요.">시안 수정 요청하기</a>
-  </div>
-</section>
-
 <footer class="site-foot">
   <div class="wrap foot-in">
     <span class="sig">박목수의 건축여행 · MJB Hills</span>
-    <span>경기도 양평군 양서면 · 시안 v3</span>
+    <span>경기도 양평군 양서면</span>
   </div>
 </footer>
 
