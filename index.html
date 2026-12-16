@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="naver-site-verification" content="294e778fe040b9d919c5ac02e076e2ed0fc8688a" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#F7F3EC">
+<meta name="theme-color" content="#0B0906">
 <title>박목수의 건축여행</title>
 
 <!-- 검색·공유 미리보기 (공개 배포용) -->
-<meta name="description" content="표준 건축가 · 명품주택 건축시공 전문 — 박목수의 건축여행. NO MANUAL, NO WORK. 착공 전 상세 시공매뉴얼 협의와 표준·정석 시공, 《행복한 집 짓기 매뉴얼: 고성편》 109쪽 전자책, 지하수 관정 시공 매뉴얼과 전원주택 현장 영상을 한 페이지에 담았습니다.">
+<meta name="description" content="표준 건축가 · 명품주택 건축시공 전문 — 박목수의 건축여행. NO MANUAL, NO WORK. 지금까지 시공한 주택별 최종 시공매뉴얼 서가(고성 신평리 109쪽 전자책 1호 완간, 문호리 2차·1차·수지·안성 매뉴얼), 전자책·종이책 출판 준비 중인 「건축현장 숨은이야기」 연재, 현장별 시공일기와 현장 영상을 한 페이지에 담았습니다.">
 <meta name="author" content="박목수">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://home.majinbaehills.com/">
@@ -16,7 +16,7 @@
 <meta property="og:site_name" content="박목수의 건축여행">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="박목수의 건축여행 · 표준 건축가 · 명품주택 건축시공">
-<meta property="og:description" content="NO MANUAL, NO WORK — 매뉴얼 없이는 착공하지 않습니다. 표준 건축가·명품주택 건축시공 전문 박목수의 건축여행. 고성편 시공매뉴얼 109쪽 전자책과 현장 영상, 정원 이야기.">
+<meta property="og:description" content="NO MANUAL, NO WORK — 매뉴얼 없이는 착공하지 않습니다. 주택별 최종 시공매뉴얼 서가(고성편 전자책 109쪽 1호 완간)와 전자책·종이책 출판 준비 중인 「건축현장 숨은이야기」 연재, 8개 현장의 시공일기와 현장 영상.">
 <meta property="og:url" content="https://home.majinbaehills.com/">
 <meta property="og:image" content="https://home.majinbaehills.com/assets/cafe-showcase.jpg">
 <meta property="og:image:width" content="1660">
@@ -205,191 +205,6 @@
     white-space:nowrap;
   }
   .jump-row a:hover{border-color:var(--oak); color:var(--oak)}
-
-  /* ---------- hero (대문 · 건축시공 전문) ---------- */
-  .hero{
-    position:relative;
-    isolation:isolate;
-    background:var(--night);
-    color:var(--night-ink);
-    border-bottom:1px solid rgba(243,234,220,.12);
-    overflow:hidden;
-  }
-  .hero::before{
-    content:"";
-    position:absolute; inset:0; z-index:0;
-    pointer-events:none;
-    background:radial-gradient(115% 80% at 10% 0%, rgba(212,155,75,.17), transparent 60%);
-  }
-  /* 3분할 시공 대표 사진 */
-  .hero-visual{
-    position:relative; z-index:1;
-    margin:0;
-    aspect-ratio:1660/350;
-    background:#0E0B08;
-    overflow:hidden;
-    border-bottom:1px solid rgba(232,200,146,.5);
-  }
-  .hero-visual img{
-    display:block;
-    width:100%; height:100%;
-    object-fit:cover;
-    object-position:center 50%;
-  }
-  .hero-visual::after{
-    content:"";
-    position:absolute; inset:0;
-    pointer-events:none;
-    background:linear-gradient(180deg, rgba(14,11,8,.30) 0%, rgba(14,11,8,0) 45%, rgba(23,19,16,.62) 100%);
-  }
-  .hero-cap-visual{
-    position:absolute; left:0; right:0; bottom:0; z-index:2;
-    display:flex; justify-content:space-between; align-items:flex-end;
-    gap:.6rem 1.2rem; flex-wrap:wrap;
-    padding:.7rem clamp(1.25rem,4vw,2.4rem);
-    font-family:var(--sans);
-    font-size:.68rem; letter-spacing:.03em;
-    color:rgba(251,247,239,.84);
-    text-shadow:0 1px 10px rgba(0,0,0,.7);
-  }
-  .hero-cap-visual .cv-short{display:none}
-  .hero-cap-visual .cv-right{color:rgba(232,200,146,.9)}
-
-  .hero-in{
-    position:relative; z-index:2;
-    width:100%;
-    padding-block:clamp(1.7rem,4.6vw,2.9rem) clamp(1.5rem,4vw,2.3rem);
-  }
-  .kicker{
-    margin:0 0 clamp(.85rem,2.4vw,1.2rem);
-    font-family:var(--sans);
-    font-weight:600;
-    font-size:clamp(.72rem,2.1vw,.82rem); letter-spacing:.12em;
-    color:#E8C892;
-    display:flex; align-items:center; gap:.7rem;
-    flex-wrap:wrap;
-  }
-  .kicker::after{
-    content:""; height:1px; width:min(130px,28vw);
-    background:rgba(232,200,146,.5);
-  }
-  /* NO MANUAL, NO WORK — 대문의 중심 */
-  .hero h1{
-    margin:0;
-    font-family:var(--serif);
-    font-weight:700;
-    font-size:clamp(2.55rem, 10.6vw, 5.6rem);
-    line-height:.95;
-    letter-spacing:-.04em;
-    text-wrap:balance;
-    text-shadow:0 3px 34px rgba(0,0,0,.5);
-  }
-  .hero h1 .l1{display:block; color:#FBF7EF}
-  .hero h1 .l2{display:block; color:#E8C892; margin-top:.04em}
-  .hero h1 .dot{color:#FBF7EF}
-  .slogan-ko{
-    margin:clamp(1.05rem,3vw,1.5rem) 0 0;
-    font-family:var(--sans);
-    font-weight:700;
-    font-size:clamp(1.02rem,3.1vw,1.34rem);
-    letter-spacing:-.025em;
-    line-height:1.5;
-    color:#FBF7EF;
-    display:flex; align-items:center; gap:.7rem; flex-wrap:wrap;
-  }
-  .slogan-ko::before{
-    content:""; flex:none;
-    width:22px; height:2px;
-    background:#E8C892;
-  }
-  .lede{
-    margin:clamp(.85rem,2.4vw,1.1rem) 0 0;
-    max-width:54ch;
-    font-size:clamp(.9rem,2.35vw,1rem);
-    line-height:1.82;
-    color:rgba(251,247,239,.82);
-  }
-  .cta-row{
-    display:flex; flex-wrap:wrap; gap:.6rem;
-    margin-block:clamp(1.3rem,3.6vw,1.9rem) 0;
-  }
-  .btn{
-    display:inline-flex; align-items:center; gap:.5rem;
-    text-decoration:none;
-    border-radius:2px;
-    padding:.78rem 1.15rem;
-    font-size:.9rem; font-weight:500;
-    letter-spacing:-.01em;
-    min-height:46px;
-    transition:transform .18s ease, background-color .2s ease, border-color .2s ease, color .2s ease;
-  }
-  .btn:active{transform:translateY(1px)}
-  .btn-fill{background:#E8C892; color:#231A12}
-  .btn-fill:hover{background:#F3DBAE}
-  .btn-sub{
-    font-family:var(--mono);
-    font-size:.6rem; letter-spacing:.1em;
-    border:1px solid rgba(35,26,18,.35);
-    border-radius:2px;
-    padding:.1rem .32rem;
-    opacity:.85;
-  }
-  .btn-line{
-    border:1px solid rgba(251,247,239,.55);
-    color:#FBF7EF;
-  }
-  .btn-line:hover{background:rgba(251,247,239,.12); border-color:#FBF7EF}
-  .hero-contact{
-    display:flex; align-items:center; gap:.5rem 1.3rem; flex-wrap:wrap;
-    margin-top:clamp(1.3rem,3.6vw,1.9rem);
-    padding-top:clamp(.8rem,2.2vw,.9rem);
-    border-top:1px solid rgba(243,234,220,.2);
-  }
-  .hero-contact .lbl{
-    font-family:var(--sans);
-    font-weight:600;
-    font-size:.68rem; letter-spacing:.12em;
-    color:rgba(232,200,146,.9);
-  }
-  .hero-tel{
-    font-family:var(--serif);
-    font-size:clamp(1.12rem,3.4vw,1.42rem);
-    font-weight:600;
-    letter-spacing:.01em;
-    color:#FBF7EF;
-    text-decoration:none;
-    border-bottom:1px solid rgba(232,200,146,.45);
-    padding-bottom:.04rem;
-  }
-  .hero-tel:hover{color:#E8C892; border-bottom-color:#E8C892}
-  .hero-mail{
-    font-family:var(--mono);
-    font-size:.78rem; letter-spacing:.02em;
-    color:rgba(251,247,239,.76);
-    text-decoration:none;
-    border-bottom:1px solid rgba(251,247,239,.28);
-    padding-bottom:.04rem;
-    overflow-wrap:anywhere;
-  }
-  .hero-mail:hover{color:#E8C892}
-  .hero-foot{
-    display:flex; justify-content:space-between; align-items:flex-end;
-    gap:.6rem 1rem; flex-wrap:wrap;
-    margin-top:clamp(.9rem,2.6vw,1.2rem);
-  }
-  .hero-cap{
-    margin:0;
-    font-family:var(--sans);
-    font-size:.72rem; letter-spacing:.02em;
-    color:rgba(251,247,239,.58);
-  }
-  .hero-note{
-    margin:0;
-    font-family:var(--pen);
-    font-size:1.02rem;
-    color:#F0CF9A;
-    letter-spacing:.01em;
-  }
 
   /* ---------- sections ---------- */
   section{scroll-margin-top:112px}
@@ -1078,26 +893,14 @@
     .ch-index a{grid-template-columns:56px minmax(0,1fr) 22px}
   }
   @media (min-width:900px){
-    .hero h1{letter-spacing:-.045em}
     .garden-grid{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr); align-items:start}
     .frames{aspect-ratio:1/1.12}
     .head-in{flex-wrap:nowrap}
     .jump-row{order:0; width:auto; margin-top:0; padding-bottom:0}
     .chapter{padding:2.4rem 2.6rem}
   }
-  @media (max-width:719px){
-    /* 좁은 화면에서는 3분할 사진 중 목조주택 외관을 크게 */
-    .hero-visual{aspect-ratio:4/3}
-    .hero-visual img{object-position:6% 50%}
-    .hero-cap-visual{padding:.6rem 1.25rem; font-size:.62rem; letter-spacing:.02em}
-    .hero-cap-visual .cv-long{display:none}
-    .hero-cap-visual .cv-short{display:inline}
-    .hero-cap-visual .cv-right{display:none}
-  }
   @media (max-width:520px){
     .steps{grid-template-columns:repeat(2, minmax(0,1fr))}
-    .hero h1{font-size:clamp(2.25rem, 11.6vw, 3.2rem)}
-    .slogan-ko::before{width:16px}
   }
   @media (max-width:380px){
     .step-t{font-size:.7rem}
@@ -1214,30 +1017,519 @@
     margin-top:.7rem; font-size:.82rem; font-weight:600; color:var(--pine);
     text-decoration:none; border-bottom:1px solid currentColor; padding-bottom:.1rem;
   }
+
+  /* ===================================================================
+     2026-12 · 네이버 카페 현장별 포트폴리오 반영 (대문 개편)
+     =================================================================== */
+  :root{
+    --navy:#0F2A5B;
+    --peach:#F3D9BE;
+    --board-ink:#F3EADC;
+    --card-cream:#FFFDF8;
+  }
+
+  /* ---------- 상단 내비게이션 ---------- */
+  .site-head.nav-dark{
+    background:#100D0A;
+    background:color-mix(in srgb, #100D0A 93%, transparent);
+    border-bottom:1px solid rgba(232,200,146,.22);
+    color:var(--board-ink);
+  }
+  .nav-in{
+    display:flex; align-items:center; gap:.9rem;
+    padding-block:.42rem; min-width:0; flex-wrap:nowrap;
+  }
+  .nav-brand{
+    display:inline-flex; align-items:center; gap:.42rem;
+    text-decoration:none; color:var(--board-ink);
+    margin-right:auto; min-width:0; flex:none;
+  }
+  .nav-brand .mark{width:22px;height:22px;color:#E8C892}
+  .nav-brand b{
+    font-family:var(--serif); font-weight:600; font-size:.9rem;
+    letter-spacing:-.01em; white-space:nowrap;
+  }
+  .nav-main{
+    display:flex; align-items:center; gap:0;
+    min-width:0; overflow-x:auto; scrollbar-width:none;
+    -webkit-overflow-scrolling:touch;
+  }
+  .nav-main::-webkit-scrollbar{display:none}
+  .nav-main a{
+    flex:none; text-decoration:none;
+    font-size:.78rem; letter-spacing:-.01em;
+    color:rgba(243,234,220,.82);
+    padding:.42rem .5rem; border-radius:2px; white-space:nowrap;
+  }
+  .nav-main a:hover{color:#E8C892; background:rgba(232,200,146,.09)}
+  .nav-main a.ext::after{
+    content:"↗"; font-size:.62em; margin-left:.16em; opacity:.55;
+    vertical-align:.15em;
+  }
+  .nav-sep{
+    flex:none; width:1px; height:13px;
+    background:rgba(243,234,220,.28); margin-inline:.45rem;
+  }
+  .nav-label{
+    flex:none; font-size:.64rem; letter-spacing:.16em;
+    color:rgba(232,200,146,.78); padding-right:.15rem; white-space:nowrap;
+  }
+  .site-head.nav-dark .themer{
+    flex:none; margin-left:.45rem;
+    border:1px solid rgba(232,200,146,.35); color:rgba(243,234,220,.8);
+    background:transparent; min-height:30px; padding:.2rem .6rem;
+  }
+  .site-head.nav-dark .themer:hover{border-color:#E8C892; color:#E8C892}
+
+  /* ---------- 대문(마스트헤드) ---------- */
+  .masthead{background:#0B0906; color:var(--board-ink); position:relative}
+  .mast-photo{
+    margin:0; position:relative; overflow:hidden;
+    background:#0E0B08; aspect-ratio:1660/350;
+  }
+  .mast-photo img{
+    display:block; width:100%; height:100%;
+    object-fit:cover; object-position:center 50%;
+  }
+  .mast-photo::after{
+    content:""; position:absolute; inset:0; pointer-events:none;
+    background:linear-gradient(180deg, rgba(11,9,6,.34) 0%, rgba(11,9,6,0) 46%, rgba(11,9,6,.55) 100%);
+  }
+  .mast-cap{
+    position:absolute; left:0; right:0; bottom:0; z-index:2;
+    display:flex; justify-content:space-between; align-items:flex-end;
+    gap:.4rem 1.2rem; flex-wrap:wrap;
+    padding:.6rem clamp(1rem,4vw,2.4rem);
+    font-size:.66rem; letter-spacing:.03em;
+    color:rgba(251,247,239,.82);
+    text-shadow:0 1px 10px rgba(0,0,0,.75);
+  }
+  .mast-cap .cv-right{color:rgba(232,200,146,.92)}
+
+  .mast-plate{
+    position:relative; z-index:3;
+    margin:-1.7rem clamp(.6rem,3vw,2.4rem) 0;
+    background:linear-gradient(135deg,#14336B 0%,#0F2A5B 55%,#0B2049 100%);
+    border:1px solid rgba(232,200,146,.2);
+    border-radius:10px;
+    box-shadow:0 26px 54px -34px rgba(0,0,0,.95), inset 0 1px 0 rgba(255,255,255,.09);
+  }
+  .plate-in{
+    display:flex; align-items:center;
+    gap:clamp(.8rem,2.6vw,2.2rem);
+    padding:clamp(.85rem,2.4vw,1.35rem) clamp(.95rem,3vw,1.9rem);
+    min-width:0;
+  }
+  .plate-role{
+    margin:0; flex:none;
+    font-size:clamp(.68rem,1.7vw,.84rem); font-weight:600;
+    line-height:1.32; letter-spacing:.02em;
+    color:rgba(255,255,255,.88);
+  }
+  .plate-title{
+    margin:0; flex:1 1 auto; min-width:0;
+    font-family:var(--serif); font-weight:700;
+    font-size:clamp(1.28rem,4.4vw,2.7rem);
+    line-height:1.12; letter-spacing:-.02em;
+    color:#FFFFFF;
+  }
+  .plate-contact{
+    margin-left:auto; flex:none;
+    display:flex; flex-direction:column; gap:.1rem;
+    text-align:right;
+  }
+  .plate-contact a{
+    color:#F4E7D2; text-decoration:none; white-space:nowrap;
+    border-bottom:1px solid transparent;
+  }
+  .plate-contact a.mail{
+    font-family:var(--mono); font-size:clamp(.62rem,1.5vw,.78rem);
+    letter-spacing:.01em; color:rgba(244,231,210,.86);
+  }
+  .plate-contact a.tel{
+    font-family:var(--serif); font-weight:600;
+    font-size:clamp(.98rem,2.5vw,1.32rem); letter-spacing:.02em;
+  }
+  .plate-contact a:hover{color:#E8C892; border-bottom-color:#E8C892}
+
+  /* ---------- NO MANUAL, NO WORK ---------- */
+  .philosophy{
+    background:#0A0806;
+    border-top:1px solid rgba(232,200,146,.14);
+    padding-block:clamp(2rem,5.2vw,3.2rem);
+  }
+  .phil-in{
+    display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);
+    gap:clamp(1rem,3.4vw,3rem); align-items:center; min-width:0;
+  }
+  .phil-big{
+    margin:0; font-family:var(--serif); font-weight:700;
+    font-size:clamp(1.9rem,6.4vw,3.9rem);
+    line-height:.97; letter-spacing:-.045em; color:#FBF7EF;
+  }
+  .phil-big span{display:block; color:#E8C892}
+  .phil-right{min-width:0}
+  .phil-slogan{
+    margin:0 0 .65rem;
+    font-size:clamp(.94rem,2.4vw,1.12rem); font-weight:700;
+    letter-spacing:-.025em; line-height:1.4; color:#FBF7EF;
+  }
+  .phil-slogan::before{content:"— "; color:#E8C892}
+  .phil-text{
+    margin:0; font-size:clamp(.82rem,2.05vw,.92rem);
+    line-height:1.88; color:rgba(243,234,220,.74);
+  }
+
+  /* ---------- 현장별 포트폴리오 보드 ---------- */
+  .board{
+    background:#171310;
+    border-top:1px solid rgba(232,200,146,.1);
+    padding-block:clamp(2.2rem,5.6vw,3.6rem) clamp(2rem,5vw,3rem);
+    color:var(--board-ink);
+  }
+  .board .wrap{width:min(100% - 1.6rem, 1340px)}
+  .board-head{display:grid; gap:.5rem; margin-bottom:clamp(1.1rem,2.8vw,1.6rem); min-width:0}
+  .board-code{
+    margin:0; display:flex; align-items:center; gap:.7rem;
+    font-family:var(--mono); font-size:.64rem; letter-spacing:.2em;
+    text-transform:uppercase; color:#E8C892;
+  }
+  .board-code::after{
+    content:""; height:1px; width:min(110px,26vw);
+    background:rgba(232,200,146,.45);
+  }
+  .board-title{
+    margin:0; font-family:var(--serif); font-weight:600;
+    font-size:clamp(1.22rem,3.4vw,1.62rem);
+    letter-spacing:-.02em; color:#FBF7EF;
+  }
+  .board-lead{
+    margin:0; max-width:54ch;
+    font-size:clamp(.78rem,2vw,.85rem); line-height:1.78;
+    color:rgba(243,234,220,.6);
+  }
+  .cols{
+    display:grid; grid-template-columns:repeat(8,minmax(0,1fr));
+    gap:.55rem; align-items:start;
+  }
+  .col{
+    min-width:0; display:flex; flex-direction:column; gap:.55rem;
+    border-radius:3px;
+  }
+  .col.is-live{
+    box-shadow:0 0 0 1px rgba(217,164,79,.55);
+    padding:3px; margin:-3px;
+    background:rgba(217,164,79,.045);
+  }
+  .col-head{
+    display:block; text-decoration:none; text-align:center;
+    padding:.42rem .35rem; border-radius:2px;
+    font-size:.68rem; font-weight:700; letter-spacing:-.02em;
+    color:#241A10; background:var(--peach);
+    border:1px solid rgba(0,0,0,.06);
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+  }
+  .col-head:hover{background:#F8E3CB}
+  .col.is-live .col-head{
+    background:#0E0B08; color:#E8C892;
+    border-color:rgba(217,164,79,.75);
+  }
+  .col-body{display:flex; flex-direction:column; gap:.5rem; min-width:0}
+
+  .cf{
+    display:block; text-decoration:none; overflow:hidden;
+    background:var(--card-cream); border:1px solid rgba(42,33,27,.12);
+    border-radius:3px;
+    box-shadow:0 10px 22px -19px rgba(0,0,0,.85);
+    transition:transform .16s ease, box-shadow .2s ease, border-color .2s ease;
+  }
+  .cf:hover{transform:translateY(-2px); box-shadow:0 16px 30px -20px rgba(0,0,0,.95); border-color:rgba(217,164,79,.6)}
+  .cf-media{
+    position:relative; display:block;
+    aspect-ratio:4/3; overflow:hidden; background:#EEE5D8;
+  }
+  .cf-media img{display:block; width:100%; height:100%; object-fit:cover}
+  .cf.is-doc .cf-media img{object-fit:contain; background:#EDE4D6}
+  .doc-label{
+    position:absolute; left:0; right:0; bottom:0;
+    background:rgba(16,13,10,.93);
+    color:#FBF7EF; font-size:.55rem; line-height:1.32;
+    letter-spacing:-.01em; padding:.26rem .34rem;
+  }
+  .cf-body{display:block; padding:.45rem .5rem .55rem}
+  .cf-t{
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical;
+    overflow:hidden;
+    font-size:.7rem; font-weight:600; line-height:1.45;
+    letter-spacing:-.015em; color:#2A211B;
+  }
+  .cf-m{display:block; margin-top:.3rem; font-size:.6rem; color:#7C6B5B}
+  .cf-d{
+    display:block; margin-top:.12rem;
+    font-family:var(--mono); font-size:.58rem; letter-spacing:.01em;
+    color:#8E7C69;
+  }
+  .cols-hint{
+    display:none; margin:.7rem 0 0;
+    font-size:.7rem; letter-spacing:.02em; color:rgba(243,234,220,.5);
+  }
+  .peek-go[hidden]{display:none}
+
+  /* ---------- 진행 중인 현장 스트립 ---------- */
+  .strip{
+    background:#120F0C;
+    border-top:1px solid rgba(232,200,146,.1);
+    padding-block:clamp(1.8rem,4.6vw,2.8rem) clamp(2.2rem,5.4vw,3.4rem);
+  }
+  .strip-head{
+    display:flex; align-items:center; gap:.9rem;
+    flex-wrap:wrap; margin-bottom:1rem;
+  }
+  .strip-title{
+    margin:0; display:inline-flex; align-items:center; gap:.4rem;
+    background:var(--peach); color:#241A10;
+    font-size:.78rem; font-weight:700; letter-spacing:-.01em;
+    padding:.42rem .85rem; border-radius:2px;
+  }
+  .strip-title span{font-weight:600; opacity:.72}
+  .strip-more{
+    margin-left:auto; text-decoration:none;
+    font-size:.74rem; color:#E8C892;
+    border-bottom:1px solid rgba(232,200,146,.42); padding-bottom:.05rem;
+  }
+  .strip-more:hover{color:#F6DDB0; border-bottom-color:#F6DDB0}
+  .strip-row{
+    list-style:none; margin:0; padding:0;
+    display:grid; grid-template-columns:repeat(8,minmax(0,1fr));
+    gap:.55rem; min-width:0;
+  }
+  .strip-row li{min-width:0}
+
+  /* ---------- 반응형 ---------- */
+  @media (max-width:1199px){
+    .cols{grid-template-columns:repeat(4,minmax(0,1fr)); gap:.6rem}
+    .strip-row{grid-template-columns:repeat(4,minmax(0,1fr)); gap:.6rem}
+    .col.is-live{padding:2px; margin:-2px}
+  }
+  @media (max-width:899px){
+    .site-head.nav-dark{position:static}
+    .nav-in{flex-wrap:wrap; row-gap:.1rem; padding-bottom:.15rem}
+    .nav-main{
+      order:3; width:100%; flex-wrap:wrap;
+      overflow:visible; row-gap:.05rem;
+      border-top:1px solid rgba(232,200,146,.16);
+      padding-top:.3rem; margin-top:.28rem;
+    }
+    .nav-main a{padding:.3rem .4rem}
+    .phil-in{grid-template-columns:minmax(0,1fr); gap:1.1rem}
+    .mast-plate{margin-top:-1.2rem}
+    .plate-title{font-size:clamp(1.55rem,6vw,2.1rem)}
+    .plate-in{flex-wrap:wrap; gap:.55rem .8rem}
+    .plate-title{order:2; flex:1 0 100%}
+    .plate-role{order:1}
+    .plate-contact{order:3; flex:1 0 100%; margin-left:0; text-align:left; flex-direction:row; gap:.9rem; align-items:baseline}
+    .cols{
+      display:flex; overflow-x:auto; scroll-snap-type:x mandatory;
+      gap:.6rem; padding-bottom:.7rem; scrollbar-width:thin;
+    }
+    .cols::-webkit-scrollbar{height:4px}
+    .cols::-webkit-scrollbar-thumb{background:rgba(232,200,146,.35); border-radius:2px}
+    .col{flex:0 0 calc(50% - .3rem); scroll-snap-align:start}
+    .col.is-live{padding:2px; margin:-2px}
+    .cols-hint{display:block}
+    .strip-row{display:flex; overflow-x:auto; scroll-snap-type:x mandatory; gap:.6rem; padding-bottom:.6rem}
+    .strip-row li{flex:0 0 46%; scroll-snap-align:start}
+  }
+  @media (max-width:560px){
+    .nav-brand b{display:none}
+    .nav-label{display:none}
+    .nav-sep{display:none}
+    .mast-photo{aspect-ratio:4/3}
+    .mast-photo img{object-position:6% 50%}
+    .mast-cap{font-size:.6rem; padding:.45rem .9rem}
+    .mast-cap .cv-long{display:none}
+  }
+
+  /* ===================================================================
+     2026-12 · 02 매뉴얼 서가 / 03 건축현장 숨은이야기 분리
+     =================================================================== */
+
+  /* 02 — 서가 */
+  .shelf-head{
+    margin:clamp(2rem,5vw,2.8rem) 0 .9rem;
+    display:grid; gap:.3rem; min-width:0;
+  }
+  .shelf-head h3{
+    margin:0; font-family:var(--serif); font-weight:600;
+    font-size:1.06rem; letter-spacing:-.02em;
+  }
+  .shelf-head p{
+    margin:0; font-size:.84rem; line-height:1.7;
+    color:var(--ink-faint); max-width:62ch;
+  }
+  .shelf{
+    display:grid; gap:.7rem;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    min-width:0;
+  }
+  .vol{
+    display:grid; align-content:start;
+    background:var(--card); border:1px solid var(--line);
+    text-decoration:none; color:inherit; min-width:0; overflow:hidden;
+    transition:border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+  }
+  .vol:hover{border-color:var(--oak); transform:translateY(-2px); box-shadow:var(--shadow)}
+  .vol-thumb{
+    position:relative; display:block;
+    aspect-ratio:4/3; overflow:hidden;
+    background:var(--paper-2); border-bottom:1px solid var(--line);
+  }
+  .vol-thumb img{width:100%; height:100%; object-fit:cover}
+  .vol-tag{
+    position:absolute; left:0; bottom:0;
+    background:rgba(16,13,10,.9); color:#FBF7EF;
+    font-family:var(--mono); font-size:.54rem; letter-spacing:.1em;
+    padding:.22rem .4rem;
+  }
+  .vol-body{display:grid; gap:.16rem; padding:.6rem .68rem .75rem; min-width:0}
+  .vol-body .vol-no{
+    font-family:var(--mono); font-size:.56rem; letter-spacing:.14em;
+    color:var(--oak);
+  }
+  .vol-body .vol-title{
+    font-family:var(--serif); font-weight:600;
+    font-size:.92rem; line-height:1.42; letter-spacing:-.02em;
+    overflow-wrap:anywhere;
+  }
+  .vol-body .vol-sub{font-size:.73rem; line-height:1.55; color:var(--ink-faint)}
+  .vol-body .vol-state{
+    margin-top:.3rem; padding-top:.38rem;
+    border-top:1px dashed var(--line);
+    font-size:.7rem; line-height:1.5; color:var(--ink-soft);
+  }
+  @media (min-width:820px){
+    .shelf{grid-template-columns:repeat(4,minmax(0,1fr)); gap:.8rem}
+  }
+
+  /* 02 — 완공 사진 6장 */
+  .done-photos{margin-top:clamp(1.2rem,3vw,1.7rem); min-width:0}
+  .done-head{
+    display:flex; align-items:baseline; justify-content:space-between;
+    gap:.6rem; flex-wrap:wrap; margin-bottom:.55rem;
+  }
+  .done-head h3{
+    margin:0; font-family:var(--serif); font-weight:600;
+    font-size:.98rem; letter-spacing:-.02em;
+  }
+  .done-head a{
+    font-family:var(--mono); font-size:.62rem; letter-spacing:.1em;
+    color:var(--ink-faint); text-decoration:none;
+  }
+  .done-head a:hover{color:var(--oak)}
+  .done-grid{
+    display:grid; gap:.45rem;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    min-width:0;
+  }
+  .done-grid figure{margin:0; display:grid; gap:.28rem; min-width:0}
+  .done-grid img{
+    width:100%; aspect-ratio:4/3; object-fit:cover;
+    border:1px solid var(--line); background:var(--paper-2);
+  }
+  .done-grid figcaption{
+    font-family:var(--mono); font-size:.56rem; letter-spacing:.02em;
+    color:var(--ink-faint); overflow-wrap:anywhere;
+  }
+  @media (min-width:820px){
+    .done-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+  }
+
+  /* 03 — 숨은이야기 */
+  .sec-sub{
+    margin:-.1rem 0 0;
+    display:inline-flex; align-items:center; gap:.45rem;
+    font-family:var(--mono); font-size:.64rem; letter-spacing:.14em;
+    color:var(--pine);
+  }
+  .sec-sub::before{content:""; width:14px; height:1px; background:currentColor; opacity:.6}
+  .sec-meta{
+    margin:.55rem 0 0; padding:0; list-style:none;
+    display:flex; flex-wrap:wrap; gap:.4rem;
+    min-width:0;
+  }
+  .sec-meta li{
+    font-size:.72rem; line-height:1.5; color:var(--ink-soft);
+    border:1px solid var(--line); border-radius:999px;
+    padding:.16rem .55rem;
+  }
+  .story-grid{
+    display:grid; gap:.6rem;
+    grid-template-columns:minmax(0,1fr);
+    min-width:0;
+  }
+  .story{
+    display:grid; grid-template-columns:88px minmax(0,1fr);
+    gap:.7rem; align-items:start;
+    padding:.55rem; background:var(--card);
+    border:1px solid var(--line); text-decoration:none; color:inherit;
+    min-width:0;
+    transition:border-color .2s ease, transform .2s ease;
+  }
+  .story:hover{border-color:var(--oak); transform:translateY(-1px)}
+  .story img{
+    width:88px; aspect-ratio:4/3; object-fit:cover;
+    border:1px solid var(--line); background:var(--paper-2);
+  }
+  .story-body{display:grid; gap:.14rem; min-width:0}
+  .story-body .story-no{
+    font-family:var(--mono); font-size:.58rem; letter-spacing:.12em;
+    color:var(--oak);
+  }
+  .story-body .story-title{
+    font-family:var(--serif); font-weight:600; font-size:.86rem;
+    line-height:1.45; letter-spacing:-.02em; overflow-wrap:anywhere;
+  }
+  .story-body .story-sub{font-size:.7rem; line-height:1.5; color:var(--ink-faint)}
+  @media (min-width:760px){
+    .story-grid{grid-template-columns:repeat(2,minmax(0,1fr)); gap:.8rem}
+  }
+  .pub-note{
+    margin:clamp(1.4rem,3.4vw,1.9rem) 0 0;
+    border:1px dashed var(--line-strong);
+    background:color-mix(in srgb, var(--card) 70%, transparent);
+    padding:clamp(.9rem,2.4vw,1.2rem) clamp(.95rem,2.8vw,1.4rem);
+    font-size:.84rem; line-height:1.75; color:var(--ink-soft);
+    min-width:0;
+  }
+  .pub-note b{
+    display:block; color:var(--ink); font-weight:600;
+    font-size:.88rem; margin-bottom:.15rem;
+  }
 </style>
 </head>
 <body>
 
-<header class="site-head">
-  <div class="wrap head-in">
-    <div class="brand">
-      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<header class="site-head nav-dark">
+  <div class="wrap nav-in">
+    <a class="nav-brand" href="#manual" aria-label="박목수의 건축여행 — 건축 매뉴얼로">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
         <path d="M4 15 16 5l12 10"/>
         <path d="M8 15v11h16V15"/>
         <path d="M16 26v-7"/>
-        <path d="M23 9c0-3 2-4 2-4s2 1 2 4c0 1.6-1 2.6-2 2.6S23 10.6 23 9Z" opacity=".75"/>
       </svg>
-      <div>
-        <p class="brand-name">박목수의 건축여행</p>
-        <p class="brand-sub">MJB HILLS · 양평</p>
-      </div>
-    </div>
-    <nav class="jump-row" aria-label="섹션 바로가기">
+      <b>박목수의 건축여행</b>
+    </a>
+    <nav class="nav-main" aria-label="주요 메뉴">
+      <a href="#field">진행중인 현장</a>
       <a href="#manual">건축 매뉴얼</a>
-      <a href="#ebooks">전자책</a>
-      <a href="#garden">낮과 밤</a>
-      <a href="#videos">현장 영상</a>
-      <a href="#channels">연결 채널</a>
+      <a href="#stories">숨은이야기</a>
+      <a href="#videos">영상자료</a>
+      <span class="nav-sep" aria-hidden="true"></span>
+      <span class="nav-label">채널</span>
+      <a class="ext" href="https://cafe.naver.com/gootaus" target="_blank" rel="noopener">네이버카페</a>
+      <a class="ext" href="https://blog.naver.com/stparkee" target="_blank" rel="noopener">네이버블로그</a>
+      <a class="ext" href="https://www.majinbaehills.com">구글블로그</a>
+      <a class="ext" href="https://www.youtube.com/channel/UCjtCAs-gU36TwshelYE_89A" target="_blank" rel="noopener">유튜브</a>
     </nav>
     <button class="themer" id="themer" type="button" aria-pressed="false">밤 화면</button>
   </div>
@@ -1245,43 +1537,276 @@
 
 <main>
 
-<section class="hero" aria-label="박목수의 건축여행 — 표준 건축가 · 명품주택 건축시공 전문">
-  <figure class="hero-visual">
+<section class="masthead" aria-label="표준 건축가 · 명품주택 — 박목수의 건축여행">
+  <figure class="mast-photo">
     <img src="assets/cafe-showcase.jpg" width="1660" height="350" fetchpriority="high" decoding="async"
          alt="박목수가 시공한 주택의 3분할 기록 — 목재 외벽이 겹겹이 이어진 주택 외관, 서까래가 드러난 거실과 주방, 목조 창호로 마감한 다이닝 공간.">
-    <figcaption class="hero-cap-visual">
+    <figcaption class="mast-cap">
       <span class="cv-long">도판 01 · 목조주택 외관 / 거실 서까래 / 목조 창호</span>
-      <span class="cv-short">도판 01 · 목조주택 외관</span>
       <span class="cv-right">표준 건축가 · 명품주택</span>
     </figcaption>
   </figure>
-  <div class="wrap hero-in">
-    <p class="kicker">표준 건축가 · 명품주택 건축시공 전문 — 박목수의 건축여행</p>
-    <h1><span class="l1">NO MANUAL,</span><span class="l2">NO WORK<span class="dot">.</span></span></h1>
-    <p class="slogan-ko">매뉴얼 없이는 착공하지 않습니다</p>
-    <p class="lede">착공 전에 상세 시공매뉴얼을 건축주와 함께 협의하고, 그 매뉴얼대로 표준·정석을 시공합니다. 도면과 치수, 자재와 공정이 글로 남아 있을 때 분쟁 없는 집이 남습니다. 박목수의 건축여행이 짓는 집은 이 원칙에서 시작합니다.</p>
-    <div class="cta-row">
-      <a class="btn btn-fill" href="manuals/goseong/index.html" data-ebook-link>고성편 시공매뉴얼 전자책 <span class="btn-sub">109쪽</span></a>
-      <a class="btn btn-line" href="https://cafe.naver.com/gootaus" target="_blank" rel="noopener">네이버 카페 바로가기</a>
+  <div class="mast-plate">
+    <div class="plate-in">
+      <p class="plate-role">표준 건축가<br>명품주택</p>
+      <h1 class="plate-title">박목수의 건축여행</h1>
+      <div class="plate-contact">
+        <a class="mail" href="mailto:stparkee@naver.com">e-mail : stparkee@naver.com</a>
+        <a class="tel" href="tel:01090215476">010-9021-5476</a>
+      </div>
     </div>
-    <div class="hero-contact">
-      <span class="lbl">상담 · 문의</span>
-      <a class="hero-tel" href="tel:01090215476">010-9021-5476</a>
-      <a class="hero-mail" href="mailto:stparkee@naver.com">stparkee@naver.com</a>
+  </div>
+</section>
+
+<section class="philosophy" aria-label="NO MANUAL, NO WORK — 매뉴얼 없이는 착공하지 않습니다">
+  <div class="wrap phil-in">
+    <h2 class="phil-big">NO MANUAL,<span>NO WORK.</span></h2>
+    <div class="phil-right">
+      <p class="phil-slogan">매뉴얼 없이는 착공하지 않습니다</p>
+      <p class="phil-text">착공 전에 상세 시공매뉴얼을 건축주와 함께 협의하고, 그 매뉴얼대로 표준·정석을 시공합니다. 도면과 치수, 자재와 공정이 글로 남아 있을 때 분쟁 없는 집이 남습니다. 박목수의 건축여행이 짓는 집은 이 원칙에서 시작합니다.</p>
     </div>
-    <div class="hero-foot">
-      <p class="hero-cap">박목수의 건축여행 · 경기 양평 마진배언덕</p>
-      <p class="hero-note">매뉴얼이 먼저, 삽이 다음</p>
+  </div>
+</section>
+
+<section class="board" id="field" aria-label="현장별 포트폴리오 — 네이버 카페 공개 글">
+  <div class="wrap">
+    <div class="board-head">
+      <p class="board-code">01 — 현장별 포트폴리오</p>
+      <h2 class="board-title">현장마다 남긴 기록</h2>
+      <p class="board-lead">네이버 카페에 올린 시공일기와 시공매뉴얼을 현장별로 모았습니다. 카드를 누르면 그 현장의 카페 글로 이어집니다.</p>
     </div>
+
+    <div class="cols">
+      <div class="col">
+        <a class="col-head" href="https://cafe.naver.com/f-e/cafes/20831545/menus/1?viewType=I" target="_blank" rel="noopener">공지사항</a>
+        <div class="col-body">
+<a class="cf" href="https://cafe.naver.com/f-e/cafes/20831545/articles/12157" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/12157.webp" width="480" height="320" loading="lazy" decoding="async" alt="고성 김회장님댁 건축 시공 MANUAL 전자책 원고 — 네이버 카페 「박목수의 건축여행」 게시글 사진"></span><span class="cf-body"><span class="cf-t">고성 김회장님댁 건축 시공 MANUAL 전자책 원고</span><span class="cf-m">건축가 박목수</span><span class="cf-d">25.12.17 · 조회 94</span></span></a>
+<a class="cf" href="https://cafe.naver.com/f-e/cafes/20831545/articles/12114" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/12114.webp" width="480" height="320" loading="lazy" decoding="async" alt="마진배 양귀비 언덕 건축여행 스튜디오 [건축의 꽃: 조경] — 네이버 카페 「박목수의 건축여행」 게시글 사진"></span><span class="cf-body"><span class="cf-t">마진배 양귀비 언덕 건축여행 스튜디오 [건축의 꽃: 조경]</span><span class="cf-m">건축가 박목수</span><span class="cf-d">25.06.16 · 조회 213</span></span></a>
+        </div>
+      </div>
+      <div class="col is-live">
+        <a class="col-head" href="https://cafe.naver.com/f-e/cafes/20831545/menus/347?viewType=I" target="_blank" rel="noopener">문호리3차 (진행현장)</a>
+        <div class="col-body">
+<a class="cf" href="https://cafe.naver.com/f-e/cafes/20831545/articles/12219" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/12219.webp" width="480" height="320" loading="lazy" decoding="async" alt="건축여행 스튜디오 조감도 수정 — 네이버 카페 「박목수의 건축여행」 게시글 사진"></span><span class="cf-body"><span class="cf-t">건축여행 스튜디오 조감도 수정</span><span class="cf-m">건축가 박목수</span><span class="cf-d">26.11.06 · 조회 16</span></span></a>
+<a class="cf is-doc" href="https://cafe.naver.com/f-e/cafes/20831545/articles/12135" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/12135.webp" width="480" height="320" loading="lazy" decoding="async" alt="박목수의 Workplace PaPa Studio 소개 — 네이버 카페 「박목수의 건축여행」 게시글 사진"></span><span class="cf-body"><span class="cf-t">박목수의 Workplace PaPa Studio 소개</span><span class="cf-m">건축가 박목수</span><span class="cf-d">25.10.09 · 조회 33</span></span></a>
+        </div>
+      </div>
+      <div class="col">
+        <a class="col-head" href="https://cafe.naver.com/f-e/cafes/20831545/menus/354?viewType=I" target="_blank" rel="noopener">고성 신평리</a>
+        <div class="col-body">
+<a class="cf is-manual" href="manuals/goseong/index.html" data-ebook-link><span class="cf-media"><img src="assets/cafe/11844.webp" width="480" height="320" loading="lazy" decoding="async" alt="건축시공 매뉴얼: 고성 토성면 신평리 김회장님댁 [최종] — 네이버 카페 「박목수의 건축여행」 게시글 사진"><span class="doc-label">고성 신평리 현장 건축시공매뉴얼(최종)</span></span><span class="cf-body"><span class="cf-t">건축시공 매뉴얼: 고성 토성면 신평리 김회장님댁 [최종]</span><span class="cf-m">건축가 박목수</span><span class="cf-d">24.04.07 · 조회 204</span></span></a>
+<a class="cf" href="https://cafe.naver.com/f-e/cafes/20831545/articles/11883" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/11883.webp" width="480" height="320" loading="lazy" decoding="async" alt="외부 담장 및 조경 공사 완료 : 고성 토성면 신평리 김회장님댁 — 네이버 카페 「박목수의 건축여행」 게시글 사진"></span><span class="cf-body"><span class="cf-t">외부 담장 및 조경 공사 완료 : 고성 토성면 신평리 김회장님댁</span><span class="cf-m">건축가 박목수</span><span class="cf-d">24.05.08 · 조회 134</span></span></a>
+        </div>
+      </div>
+      <div class="col">
+        <a class="col-head" href="https://cafe.naver.com/f-e/cafes/20831545/menus/345?viewType=I" target="_blank" rel="noopener">서종 문호리2차</a>
+        <div class="col-body">
+<a class="cf is-manual" href="https://cafe.naver.com/f-e/cafes/20831545/articles/11377" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/11377.webp" width="480" height="320" loading="lazy" decoding="async" alt="건축을 마치며. . . : 양평 서종면 문호리-2호(청미연) 건축여행 매뉴얼 [최종] — 네이버 카페 「박목수의 건축여행」 게시글 사진"><span class="doc-label">서종 문호리 2차 건축시공매뉴얼(최종)</span></span><span class="cf-body"><span class="cf-t">건축을 마치며. . . : 양평 서종면 문호리-2호(청미연) 건축여행 매뉴얼 [최종]</span><span class="cf-m">건축가 박목수</span><span class="cf-d">22.08.25 · 조회 212</span></span></a>
+<a class="cf" href="https://cafe.naver.com/f-e/cafes/20831545/articles/11379" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/11379.webp" width="480" height="320" loading="lazy" decoding="async" alt="건축을 마치며. . . : 양평 서종면 문호리-2호(청미연) 건축여행 일보 [8/25일 : 마지막] — 네이버 카페 「박목수의 건축여행」 게시글 사진"></span><span class="cf-body"><span class="cf-t">건축을 마치며. . . : 양평 서종면 문호리-2호(청미연) 건축여행 일보 [8/25일 : 마지막]</span><span class="cf-m">건축가 박목수</span><span class="cf-d">22.08.25 · 조회 1,034</span></span></a>
+        </div>
+      </div>
+      <div class="col">
+        <a class="col-head" href="https://cafe.naver.com/f-e/cafes/20831545/menus/336?viewType=I" target="_blank" rel="noopener">서종 문호리1차</a>
+        <div class="col-body">
+<a class="cf is-manual" href="https://cafe.naver.com/f-e/cafes/20831545/articles/11078" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/11078.webp" width="480" height="320" loading="lazy" decoding="async" alt="양평 서종면 조선생님댁 박목수의 건축여행 매뉴얼 [수정: 10/3일] — 네이버 카페 「박목수의 건축여행」 게시글 사진"><span class="doc-label">서종 문호리 1차 건축시공매뉴얼(최종)</span></span><span class="cf-body"><span class="cf-t">양평 서종면 조선생님댁 박목수의 건축여행 매뉴얼 [수정: 10/3일]</span><span class="cf-m">건축가 박목수</span><span class="cf-d">21.10.03 · 조회 398</span></span></a>
+<a class="cf is-doc" href="https://cafe.naver.com/f-e/cafes/20831545/articles/11144" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/11144.webp" width="480" height="320" loading="lazy" decoding="async" alt="마무리 작업 : 양평 서종면 조선생님댁 건축여행 일보 [12/14일] — 네이버 카페 「박목수의 건축여행」 게시글 사진"></span><span class="cf-body"><span class="cf-t">마무리 작업 : 양평 서종면 조선생님댁 건축여행 일보 [12/14일]</span><span class="cf-m">건축가 박목수</span><span class="cf-d">21.12.14 · 조회 296</span></span></a>
+        </div>
+      </div>
+      <div class="col">
+        <a class="col-head" href="https://cafe.naver.com/f-e/cafes/20831545/menus/335?viewType=I" target="_blank" rel="noopener">수지 신봉동</a>
+        <div class="col-body">
+<a class="cf is-manual" href="https://cafe.naver.com/f-e/cafes/20831545/articles/10985" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/10985.webp" width="480" height="320" loading="lazy" decoding="async" alt="용인 수지 정대표님댁 건축시공 매뉴얼 [수정: 마지막] — 네이버 카페 「박목수의 건축여행」 게시글 사진"><span class="doc-label">수지 신봉동 건축시공매뉴얼(최종)</span></span><span class="cf-body"><span class="cf-t">용인 수지 정대표님댁 건축시공 매뉴얼 [수정: 마지막]</span><span class="cf-m">건축가 박목수</span><span class="cf-d">21.07.08 · 조회 203</span></span></a>
+<a class="cf" href="https://cafe.naver.com/f-e/cafes/20831545/articles/11070" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/11070.webp" width="480" height="320" loading="lazy" decoding="async" alt="용인 수지 정대표님댁 사용승인 점검 [9/29일] — 네이버 카페 「박목수의 건축여행」 게시글 사진"></span><span class="cf-body"><span class="cf-t">용인 수지 정대표님댁 사용승인 점검 [9/29일]</span><span class="cf-m">건축가 박목수</span><span class="cf-d">21.09.29 · 조회 222</span></span></a>
+        </div>
+      </div>
+      <div class="col">
+        <a class="col-head" href="https://cafe.naver.com/f-e/cafes/20831545/menus/331?viewType=I" target="_blank" rel="noopener">안성 삼죽면</a>
+        <div class="col-body">
+<a class="cf is-doc is-manual" href="https://cafe.naver.com/f-e/cafes/20831545/articles/10709" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/10709.webp" width="480" height="320" loading="lazy" decoding="async" alt="안성시 삼죽면 이선생님댁 박목수의 건축여행 매뉴얼 2-1 — 네이버 카페 「박목수의 건축여행」 게시글 사진"><span class="doc-label">안성 삼죽면 건축시공매뉴얼(최종)</span></span><span class="cf-body"><span class="cf-t">안성시 삼죽면 이선생님댁 박목수의 건축여행 매뉴얼 2-1</span><span class="cf-m">건축가 박목수</span><span class="cf-d">20.10.25 · 조회 595</span></span></a>
+<a class="cf" href="https://cafe.naver.com/f-e/cafes/20831545/articles/10856" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/10856.webp" width="480" height="320" loading="lazy" decoding="async" alt="안성 삼죽 율곡리 이선생님댁 건축여행 일보[건축 종료] — 네이버 카페 「박목수의 건축여행」 게시글 사진"></span><span class="cf-body"><span class="cf-t">안성 삼죽 율곡리 이선생님댁 건축여행 일보[건축 종료]</span><span class="cf-m">건축가 박목수</span><span class="cf-d">21.03.30 · 조회 365</span></span></a>
+        </div>
+      </div>
+      <div class="col">
+        <a class="col-head" href="https://cafe.naver.com/f-e/cafes/20831545/menus/379?viewType=I" target="_blank" rel="noopener">건축현장 숨은이야기</a>
+        <div class="col-body">
+<a class="cf" href="https://cafe.naver.com/f-e/cafes/20831545/articles/12195" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/12195.webp" width="480" height="320" loading="lazy" decoding="async" alt="37장: 우리가 지향해야 할 &#x27;한국형 패시브하우스 — 네이버 카페 「박목수의 건축여행」 게시글 사진"></span><span class="cf-body"><span class="cf-t">37장: 우리가 지향해야 할 &#x27;한국형 패시브하우스</span><span class="cf-m">건축가 박목수</span><span class="cf-d">26.03.01 · 조회 75</span></span></a>
+<a class="cf" href="https://cafe.naver.com/f-e/cafes/20831545/articles/12192" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/12192.webp" width="480" height="320" loading="lazy" decoding="async" alt="24장: 지열 보일러란? (확실한 난방은 단열) — 네이버 카페 「박목수의 건축여행」 게시글 사진"></span><span class="cf-body"><span class="cf-t">24장: 지열 보일러란? (확실한 난방은 단열)</span><span class="cf-m">건축가 박목수</span><span class="cf-d">26.02.08 · 조회 26</span></span></a>
+        </div>
+      </div>
+    </div>
+    <p class="cols-hint">← 옆으로 넘기면 8개 현장을 모두 보실 수 있습니다 →</p>
+  </div>
+</section>
+
+<section class="strip" id="running" aria-label="문호리 3차 진행 중인 현장">
+  <div class="wrap">
+    <div class="strip-head">
+      <h2 class="strip-title">문호리 3차 <span>(진행중인 현장)</span></h2>
+      <a class="strip-more" href="https://cafe.naver.com/f-e/cafes/20831545/menus/347?viewType=I" target="_blank" rel="noopener">카페에서 더 보기 →</a>
+    </div>
+    <ul class="strip-row">
+        <li><a class="cf" href="https://cafe.naver.com/f-e/cafes/20831545/articles/12219" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/12219.webp" width="480" height="320" loading="lazy" decoding="async" alt="건축여행 스튜디오 조감도 수정 — 네이버 카페 「박목수의 건축여행」 게시글 사진"></span><span class="cf-body"><span class="cf-t">건축여행 스튜디오 조감도 수정</span><span class="cf-m">건축가 박목수</span><span class="cf-d">26.11.06 · 조회 16</span></span></a></li>
+        <li><a class="cf" href="https://cafe.naver.com/f-e/cafes/20831545/articles/12139" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/12139.webp" width="480" height="320" loading="lazy" decoding="async" alt="마진배 언덕의 멋진 가을 풍경 — 네이버 카페 「박목수의 건축여행」 게시글 사진"></span><span class="cf-body"><span class="cf-t">마진배 언덕의 멋진 가을 풍경</span><span class="cf-m">건축가 박목수</span><span class="cf-d">25.10.25 · 조회 47</span></span></a></li>
+        <li><a class="cf" href="https://cafe.naver.com/f-e/cafes/20831545/articles/12136" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/12136.webp" width="480" height="320" loading="lazy" decoding="async" alt="마진배 PaPa 스튜디오 메리골드 언덕 — 네이버 카페 「박목수의 건축여행」 게시글 사진"></span><span class="cf-body"><span class="cf-t">마진배 PaPa 스튜디오 메리골드 언덕</span><span class="cf-m">건축가 박목수</span><span class="cf-d">25.10.10 · 조회 50</span></span></a></li>
+        <li><a class="cf is-doc" href="https://cafe.naver.com/f-e/cafes/20831545/articles/12135" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/12135.webp" width="480" height="320" loading="lazy" decoding="async" alt="박목수의 Workplace PaPa Studio 소개 — 네이버 카페 「박목수의 건축여행」 게시글 사진"></span><span class="cf-body"><span class="cf-t">박목수의 Workplace PaPa Studio 소개</span><span class="cf-m">건축가 박목수</span><span class="cf-d">25.10.09 · 조회 33</span></span></a></li>
+        <li><a class="cf" href="https://cafe.naver.com/f-e/cafes/20831545/articles/12131" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/12131.webp" width="480" height="320" loading="lazy" decoding="async" alt="마진배 언덕 PaPa Studio 정원과 작은 연못 — 네이버 카페 「박목수의 건축여행」 게시글 사진"></span><span class="cf-body"><span class="cf-t">마진배 언덕 PaPa Studio 정원과 작은 연못</span><span class="cf-m">건축가 박목수</span><span class="cf-d">25.09.18 · 조회 64</span></span></a></li>
+        <li><a class="cf" href="https://cafe.naver.com/f-e/cafes/20831545/articles/12119" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/12119.webp" width="480" height="320" loading="lazy" decoding="async" alt="마진배 양귀비 언덕 7월의 정원 — 네이버 카페 「박목수의 건축여행」 게시글 사진"></span><span class="cf-body"><span class="cf-t">마진배 양귀비 언덕 7월의 정원</span><span class="cf-m">건축가 박목수</span><span class="cf-d">25.07.14 · 조회 33</span></span></a></li>
+        <li><a class="cf" href="https://cafe.naver.com/f-e/cafes/20831545/articles/12114" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/12114.webp" width="480" height="320" loading="lazy" decoding="async" alt="마진배 양귀비 언덕 건축여행 스튜디오 [건축의 꽃: 조경] — 네이버 카페 「박목수의 건축여행」 게시글 사진"></span><span class="cf-body"><span class="cf-t">마진배 양귀비 언덕 건축여행 스튜디오 [건축의 꽃: 조경]</span><span class="cf-m">건축가 박목수</span><span class="cf-d">25.06.16 · 조회 213</span></span></a></li>
+        <li><a class="cf" href="https://cafe.naver.com/f-e/cafes/20831545/articles/12113" target="_blank" rel="noopener"><span class="cf-media"><img src="assets/cafe/12113.webp" width="480" height="320" loading="lazy" decoding="async" alt="옥상정원이 마무리되어가고 있습니다 — 네이버 카페 「박목수의 건축여행」 게시글 사진"></span><span class="cf-body"><span class="cf-t">옥상정원이 마무리되어가고 있습니다</span><span class="cf-m">건축가 박목수</span><span class="cf-d">25.06.05 · 조회 122</span></span></a></li>
+    </ul>
   </div>
 </section>
 
 <section class="band" id="manual">
   <div class="wrap">
     <div class="sec-head">
-      <p class="sec-code">01 — 실전 시공 노트</p>
-      <h2>건축 매뉴얼</h2>
-      <p class="sec-lead">현장에서 겪은 실패 사례와 표준 시공 절차를 장(章)으로 정리했습니다. 알고 시작하면 뼈를 깎는 고통이 따르고, 모르고 시작하면 모든 것을 잃는 곳이 건축 현장입니다.</p>
+      <p class="sec-code">02 — 주택별 최종 시공매뉴얼</p>
+      <h2>건축 매뉴얼 서가</h2>
+      <p class="sec-lead">지금까지 시공한 주택마다 남은 <b>최종 시공매뉴얼</b>만 한 권씩 세웁니다. 건축주와 함께 협의한 도면과 치수, 자재와 공정이 그대로 담긴 그 집의 마지막 기록입니다. 첫 권인 고성 신평리 김회장님댁은 109쪽으로 완간했습니다.</p>
+    </div>
+
+    <a class="ebook" href="manuals/goseong/index.html" id="ebookCard" aria-label="《행복한 집 짓기 매뉴얼: 고성편》 전자책 열기">
+      <div class="eb-cover">
+        <span class="eb-flag">E-BOOK 1 · 완간</span>
+        <img src="assets/ebook/p001.webp" width="1280" height="720" loading="lazy"
+             alt="《행복한 집 짓기 매뉴얼 : 고성편》 전자책 표지.">
+      </div>
+      <div class="eb-body">
+        <p class="eb-vol">제1권 · 109쪽 + 완공 사진 6장</p>
+        <h3>행복한 집 짓기 매뉴얼<small>고성편 — 실제 건축 현장에서 쓰인 단독주택 시공기준</small></h3>
+        <p class="eb-desc">2023년 9월 계약, 2024년 4월 완공. 강원 고성군 토성면 신평리 현장에서 실제로 쓰인 시공 매뉴얼입니다. 기초공사부터 목구조, 외부마감, 창호, 배관, 타일, 조명과 조경, 오·하수 배관까지 12장 109쪽.</p>
+        <ul class="eb-tags">
+          <li>건축개요</li><li>기초공사</li><li>목구조공사</li><li>외부마감</li>
+          <li>창호규격</li><li>배관</li><li>타일·마루</li><li>조명 및 조경</li>
+          <li>구조·단열·결로</li><li>오·하수</li>
+        </ul>
+        <p class="eb-cta">전자책 펼쳐 보기</p>
+      </div>
+    </a>
+
+    <div class="eb-peek" id="ebPeek" hidden>
+      <p class="peek-head">미리보기 — 고성편에서 8쪽</p>
+      <div class="peek-stage">
+        <img id="peekImg" src="assets/ebook/p001.webp" width="1280" height="720" loading="lazy" alt="전자책 표지">
+        <p class="peek-cap" id="peekCap">1쪽 · 표지</p>
+      </div>
+      <div class="peek-strip">
+        <figure data-p="1" class="is-on"><img src="assets/ebook/p001.webp" width="1280" height="720" loading="lazy" alt="전자책 표지"><figcaption>표지</figcaption></figure>
+        <figure data-p="5"><img src="assets/ebook/p005.webp" width="1280" height="720" loading="lazy" alt="목차 — 건축시공 매뉴얼 12장"><figcaption>목차 · 12장</figcaption></figure>
+        <figure data-p="11"><img src="assets/ebook/p011.webp" width="1280" height="720" loading="lazy" alt="1층 평면도와 치수"><figcaption>평면도 · 치수</figcaption></figure>
+        <figure data-p="24"><img src="assets/ebook/p024.webp" width="1280" height="720" loading="lazy" alt="목구조 3D 뷰"><figcaption>목구조 3D View</figcaption></figure>
+        <figure data-p="47"><img src="assets/ebook/p047.webp" width="1280" height="720" loading="lazy" alt="외부마감재 색상과 면적"><figcaption>외부마감 색상</figcaption></figure>
+        <figure data-p="59"><img src="assets/ebook/p059.webp" width="1280" height="720" loading="lazy" alt="타일 시공면적과 수량"><figcaption>타일 수량</figcaption></figure>
+        <figure data-p="70"><img src="assets/ebook/p070.webp" width="1280" height="720" loading="lazy" alt="조경계획 — 담장·대문·마당"><figcaption>조경계획</figcaption></figure>
+        <figure data-p="74"><img src="assets/ebook/p074.webp" width="1280" height="720" loading="lazy" alt="목구조 기초이론 — 앙카볼트 설치기준"><figcaption>구조 상세</figcaption></figure>
+      </div>
+      <p class="peek-note">앱 화면에서는 여기서 몇 쪽만 미리 보실 수 있습니다. <b>109쪽 전체와 완공 사진</b>은 홈페이지의 전자책에서 책장처럼 넘기실 수 있습니다.</p>
+      <a class="peek-go" href="manuals/goseong/index.html">전체 109쪽 보기</a>
+    </div>
+
+    <div class="done-photos">
+      <div class="done-head">
+        <h3>고성 신평리 — 완공 사진 6장</h3>
+        <a href="manuals/goseong/index.html" data-ebook-link>전자책 사진 탭에서 크게 보기 →</a>
+      </div>
+      <div class="done-grid">
+        <figure>
+          <img src="assets/goseong-done-1.jpg" width="1280" height="746" loading="lazy" alt="낮에 본 고성 신평리 주택의 정면. 흰색 대문과 조적 담장, 주차장 고흥석, 뒤로 집의 외벽과 창호가 보인다.">
+          <figcaption>01 · 정면과 대문</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/goseong-done-2.jpg" width="1280" height="657" loading="lazy" alt="해질녘 담장과 휀스에 설치한 태양광 조명이 켜진 주택 전경. 파란 하늘과 능선이 배경이다.">
+          <figcaption>02 · 해질녘 조명</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/goseong-done-3.jpg" width="1280" height="721" loading="lazy" alt="집 마당에서 본 현무암 판석 마당과 잔디, 뒤로 산 능선이 펼쳐진 사진.">
+          <figcaption>03 · 마당과 능선</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/goseong-done-4.jpg" width="1280" height="960" loading="lazy" alt="흰색 휀스와 백자갈 마감을 따라 난 마당 옆 통로, 뒤로 초록 언덕이 보인다.">
+          <figcaption>04 · 휀스와 통로</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/goseong-done-5.jpg" width="1000" height="1334" loading="lazy" alt="조적 담장과 외벽 사이로 난 백자갈 통로, 바닥에 배수 트렌치가 보이는 세로 사진.">
+          <figcaption>05 · 백자갈 통로</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/goseong-done-6.jpg" width="1280" height="762" loading="lazy" alt="주차장 고흥석 시공 현장. 집 앞 주차장 바닥과 조경석을 쌓은 모습이 보인다.">
+          <figcaption>06 · 주차장 고흥석</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="shelf-head">
+      <h3>서가 — 함께 지은 집들의 최종 매뉴얼</h3>
+      <p>고성편과 나란히 꽂힐 자리입니다. 지금은 카페에 올린 최종 매뉴얼로 이어지고, 현장별 PDF를 보내 주시면 전자책으로 만들어 이 서가에 바로 꽂아 드립니다.</p>
+    </div>
+    <div class="shelf">
+      <a class="vol" href="https://cafe.naver.com/f-e/cafes/20831545/articles/11377" target="_blank" rel="noopener">
+        <span class="vol-thumb">
+          <img src="assets/cafe/11377.webp" width="480" height="320" loading="lazy" alt="건축을 마치며. . . : 양평 서종면 문호리-2호(청미연) 건축여행 매뉴얼 [최종] — 네이버 카페 「박목수의 건축여행」 게시글 사진">
+          <span class="vol-tag">최종 매뉴얼</span>
+        </span>
+        <span class="vol-body">
+          <span class="vol-no">제2권 · 전자책 준비</span>
+          <span class="vol-title">서종 문호리 2차<br>청미연</span>
+          <span class="vol-sub">2022.08.25 · 카페 매뉴얼 [최종]</span>
+          <span class="vol-state">PDF를 주시면 이 자리에 전자책으로</span>
+        </span>
+      </a>
+      <a class="vol" href="https://cafe.naver.com/f-e/cafes/20831545/articles/11078" target="_blank" rel="noopener">
+        <span class="vol-thumb">
+          <img src="assets/cafe/11078.webp" width="480" height="320" loading="lazy" alt="양평 서종면 조선생님댁 박목수의 건축여행 매뉴얼 [수정: 10/3일] — 네이버 카페 「박목수의 건축여행」 게시글 사진">
+          <span class="vol-tag">최종 매뉴얼</span>
+        </span>
+        <span class="vol-body">
+          <span class="vol-no">제3권 · 전자책 준비</span>
+          <span class="vol-title">서종 문호리 1차<br>조선생님댁</span>
+          <span class="vol-sub">2021.10.03 · 카페 매뉴얼 [최종]</span>
+          <span class="vol-state">PDF를 주시면 이 자리에 전자책으로</span>
+        </span>
+      </a>
+      <a class="vol" href="https://cafe.naver.com/f-e/cafes/20831545/articles/10985" target="_blank" rel="noopener">
+        <span class="vol-thumb">
+          <img src="assets/cafe/10985.webp" width="480" height="320" loading="lazy" alt="용인 수지 정대표님댁 건축시공 매뉴얼 [수정: 마지막] — 네이버 카페 「박목수의 건축여행」 게시글 사진">
+          <span class="vol-tag">최종 매뉴얼</span>
+        </span>
+        <span class="vol-body">
+          <span class="vol-no">제4권 · 전자책 준비</span>
+          <span class="vol-title">용인 수지 신봉동<br>정대표님댁</span>
+          <span class="vol-sub">2021.07.08 · 카페 매뉴얼 [최종]</span>
+          <span class="vol-state">PDF를 주시면 이 자리에 전자책으로</span>
+        </span>
+      </a>
+      <a class="vol" href="https://cafe.naver.com/f-e/cafes/20831545/articles/10709" target="_blank" rel="noopener">
+        <span class="vol-thumb">
+          <img src="assets/cafe/10709.webp" width="480" height="320" loading="lazy" alt="안성시 삼죽면 이선생님댁 박목수의 건축여행 매뉴얼 2-1 — 네이버 카페 「박목수의 건축여행」 게시글 사진">
+          <span class="vol-tag">최종 매뉴얼</span>
+        </span>
+        <span class="vol-body">
+          <span class="vol-no">제5권 · 전자책 준비</span>
+          <span class="vol-title">안성 삼죽면<br>이선생님댁</span>
+          <span class="vol-sub">2020.10.25 · 카페 매뉴얼 [최종]</span>
+          <span class="vol-state">PDF를 주시면 이 자리에 전자책으로</span>
+        </span>
+      </a>
+    </div>
+    <p class="eb-note">《고성편》은 책장처럼 넘길 수도 있고, 연속 스크롤로 쭉 내려 볼 수도 있습니다. 완공·조경 사진은 전자책 두 번째 탭에 모았습니다.</p>
+  </div>
+</section>
+
+<section class="band band-2" id="stories">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-code">03 — 숨은이야기 연재</p>
+      <h2>건축현장 숨은이야기</h2>
+      <p class="sec-sub">전자책·종이책 출판 준비 연재</p>
+      <p class="sec-lead">현장에서만 알 수 있었던, 남들이 알려 주지 않는 실제 경험을 장(章)으로 연재합니다. <b>현장별 최종 매뉴얼(02)</b>과는 다른 글입니다. 지금 쓴 연재는 모아서 <b>전자책과 종이책</b>으로 출판할 준비를 하고 있습니다.</p>
+      <ul class="sec-meta">
+        <li>6장 · 7장 · 8장 · 9장 · 24장 · 25장 · 26장 · 37장</li>
+        <li>전자책·종이책 출판 준비 중</li>
+        <li>카페 연재 + 구글 블로그</li>
+      </ul>
     </div>
 
     <article class="chapter">
@@ -1372,7 +1897,30 @@
     </article>
 
     <div class="index-head">
-      <h3>건축 연재 모아보기</h3>
+      <h3>카페 「건축현장 숨은이야기」 대표 글</h3>
+      <a href="https://cafe.naver.com/f-e/cafes/20831545/menus/379?viewType=I" target="_blank" rel="noopener">카페 연재 전체 보기 →</a>
+    </div>
+    <div class="story-grid">
+      <a class="story" href="https://cafe.naver.com/f-e/cafes/20831545/articles/12195" target="_blank" rel="noopener">
+        <img src="assets/cafe/12195.webp" width="480" height="320" loading="lazy" alt="37장: 우리가 지향해야 할 '한국형 패시브하우스 — 네이버 카페 「박목수의 건축여행」 게시글 사진">
+        <span class="story-body">
+          <span class="story-no">37장 · 2026.03.01</span>
+          <span class="story-title">우리가 지향해야 할 ‘한국형 패시브하우스’</span>
+          <span class="story-sub">단열과 기밀, 우리 기후에 맞춘 집의 기준</span>
+        </span>
+      </a>
+      <a class="story" href="https://cafe.naver.com/f-e/cafes/20831545/articles/12192" target="_blank" rel="noopener">
+        <img src="assets/cafe/12192.webp" width="480" height="320" loading="lazy" alt="24장: 지열 보일러란? (확실한 난방은 단열) — 네이버 카페 「박목수의 건축여행」 게시글 사진">
+        <span class="story-body">
+          <span class="story-no">24장 · 2026.02.08</span>
+          <span class="story-title">지열 보일러란? — 확실한 난방은 단열</span>
+          <span class="story-sub">난방 설비보다 먼저 볼 것</span>
+        </span>
+      </a>
+    </div>
+
+    <div class="index-head">
+      <h3>구글 블로그 연재 모아보기 · 6편</h3>
       <a href="https://www.majinbaehills.com">전체 글 보기 →</a>
     </div>
     <ul class="ch-index">
@@ -1407,63 +1955,15 @@
         <span class="arw" aria-hidden="true">→</span>
       </a></li>
     </ul>
-  </div>
-</section>
 
-<section class="band" id="ebooks">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="sec-code">02 — 현장별 시공 매뉴얼</p>
-      <h2>현장별 건축시공 매뉴얼 전자책</h2>
-      <p class="sec-lead">한 채의 집을 지으면서 만든 시공기준서를, 그 현장의 이름 그대로 전자책으로 남깁니다. 도면과 치수, 사진과 소요자재를 장(章)마다 정리했습니다.</p>
-    </div>
-
-    <a class="ebook" href="manuals/goseong/index.html" id="ebookCard" aria-label="《행복한 집 짓기 매뉴얼: 고성편》 전자책 열기">
-      <div class="eb-cover">
-        <span class="eb-flag">E-BOOK 1</span>
-        <img src="manuals/goseong/pages/001.webp" width="1280" height="720" loading="lazy"
-             alt="《행복한 집 짓기 매뉴얼 : 고성편》 전자책 표지.">
-      </div>
-      <div class="eb-body">
-        <p class="eb-vol">제1권 · 109쪽 + 완공 사진</p>
-        <h3>행복한 집 짓기 매뉴얼<small>고성편 — 실제 건축 현장에서 쓰인 단독주택 시공기준</small></h3>
-        <p class="eb-desc">2023년 9월 계약, 2024년 4월 완공. 강원 고성군 토성면 신평리 현장에서 실제로 쓰인 시공 매뉴얼입니다. 기초공사부터 목구조, 외부마감, 창호, 배관, 타일, 조명과 조경, 오·하수 배관까지 12장 109쪽.</p>
-        <ul class="eb-tags">
-          <li>건축개요</li><li>기초공사</li><li>목구조공사</li><li>외부마감</li>
-          <li>창호규격</li><li>배관</li><li>타일·마루</li><li>조명 및 조경</li>
-          <li>구조·단열·결로</li><li>오·하수</li>
-        </ul>
-        <p class="eb-cta">전자책 펼쳐 보기</p>
-      </div>
-    </a>
-
-    <div class="eb-peek" id="ebPeek" hidden>
-      <p class="peek-head">미리보기 — 고성편에서</p>
-      <div class="peek-stage">
-        <img id="peekImg" src="manuals/goseong/pages/001.webp" width="1280" height="720" loading="lazy" alt="전자책 표지">
-        <p class="peek-cap" id="peekCap">1쪽 · 표지</p>
-      </div>
-      <div class="peek-strip">
-        <figure data-p="1" class="is-on"><img src="manuals/goseong/pages/001.webp" width="1280" height="720" loading="lazy" alt="전자책 표지"><figcaption>표지</figcaption></figure>
-        <figure data-p="5"><img src="manuals/goseong/pages/005.webp" width="1280" height="720" loading="lazy" alt="목차 — 건축시공 매뉴얼 12장"><figcaption>목차 · 12장</figcaption></figure>
-        <figure data-p="11"><img src="manuals/goseong/pages/011.webp" width="1280" height="720" loading="lazy" alt="1층 평면도와 치수"><figcaption>평면도 · 치수</figcaption></figure>
-        <figure data-p="24"><img src="manuals/goseong/pages/024.webp" width="1280" height="720" loading="lazy" alt="목구조 3D 뷰"><figcaption>목구조 3D View</figcaption></figure>
-        <figure data-p="47"><img src="manuals/goseong/pages/047.webp" width="1280" height="720" loading="lazy" alt="외부마감재 색상과 면적"><figcaption>외부마감 색상</figcaption></figure>
-        <figure data-p="59"><img src="manuals/goseong/pages/059.webp" width="1280" height="720" loading="lazy" alt="타일 시공면적과 수량"><figcaption>타일 수량</figcaption></figure>
-        <figure data-p="70"><img src="manuals/goseong/pages/070.webp" width="1280" height="720" loading="lazy" alt="조경계획 — 담장·대문·마당"><figcaption>조경계획</figcaption></figure>
-        <figure data-p="74"><img src="manuals/goseong/pages/074.webp" width="1280" height="720" loading="lazy" alt="목구조 기초이론 — 앙카볼트 설치기준"><figcaption>구조 상세</figcaption></figure>
-      </div>
-      <p class="peek-note">앱 화면에서는 여기서 몇 쪽만 미리 보실 수 있습니다. <b>109쪽 전체와 완공 사진</b>은 홈페이지의 전자책에서 책장처럼 넘기실 수 있습니다.</p>
-      <a class="peek-go" href="manuals/goseong/index.html">전체 109쪽 보기</a>
-    </div>
-    <p class="eb-note">책장처럼 넘길 수도 있고, 연속 스크롤로 쭉 내려 볼 수도 있습니다. 《고성편》에 쓰인 완공·조경 사진은 전자책 두 번째 탭에 모았습니다.</p>
+    <p class="pub-note"><b>전자책·종이책 출판 준비 중</b>이 연재는 현장별 최종 매뉴얼(02)과 달리, 한 현장에 매인 기록이 아니라 어느 집을 지어도 통하는 경험을 장으로 묶은 글입니다. 연재가 쌓이는 대로 전자책과 종이책으로 엮어 낼 예정입니다.</p>
   </div>
 </section>
 
 <section class="band night" id="garden">
   <div class="wrap">
     <div class="sec-head">
-      <p class="sec-code">03 — 정원</p>
+      <p class="sec-code">04 — 정원</p>
       <h2>마진배언덕의 낮과 밤</h2>
       <p class="sec-lead">같은 자리에 서서 낮의 볕과 밤의 불빛을 봅니다. 정원은 집을 짓는 일만큼 오래 걸리는 두 번째 공사입니다.</p>
     </div>
@@ -1525,7 +2025,7 @@
 <section class="band" id="videos">
   <div class="wrap">
     <div class="sec-head">
-      <p class="sec-code">04 — 영상 기록</p>
+      <p class="sec-code">05 — 영상 기록</p>
       <h2>건축 유튜브 영상</h2>
       <p class="sec-lead">설계안부터 기초공사, 콘크리트 타설, 마감까지. 유튜브 채널에 올린 영상 가운데 집 짓는 이야기만 골라 이 페이지에 함께 담았습니다. 제목을 누르면 유튜브에서 바로 재생됩니다.</p>
     </div>
@@ -1659,7 +2159,7 @@
 <section class="band band-2" id="channels">
   <div class="wrap">
     <div class="sec-head">
-      <p class="sec-code">05 — 연결 채널</p>
+      <p class="sec-code">06 — 연결 채널</p>
       <h2>박목수를 만나는 곳</h2>
       <p class="sec-lead">현장 일지와 매뉴얼은 카페에, 정리된 연재는 블로그에, 이야기는 영상으로 이어집니다.</p>
     </div>
