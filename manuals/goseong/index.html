@@ -905,6 +905,18 @@
 
   /* ---------- start ---------- */
   var startPage = 1, startMode = 'book', startTab = 'book';
+  /* 링크로 특정 쪽 바로 열기 — ?page=N 또는 #p=N (자재 페이지·매뉴얼 목차에서 연결) */
+  var linkPage = 0;
+  try{
+    var pm = /[?&]page=(\d+)/.exec(location.search);
+    if (pm) linkPage = parseInt(pm[1], 10);
+    if (!linkPage){
+      var hm = /^#p(\d+)$/.exec(location.hash || '');
+      if (hm) linkPage = parseInt(hm[1], 10);
+    }
+    if (!(linkPage >= 1 && linkPage <= TOTAL)) linkPage = 0;
+    if (linkPage) startPage = linkPage;
+  }catch(e){}
   try{
     var sp = parseInt(localStorage.getItem('mjb.page'), 10);
     if (sp >= 1 && sp <= TOTAL) startPage = sp;
@@ -917,6 +929,19 @@
   paintChrome();
   if (startMode === 'flow'){ setMode('flow'); } else { renderBook(); }
   if (startTab === 'photos'){ showTab('photos'); }
+
+  /* 링크로 지정한 쪽이 있으면 그 쪽으로 이동하고 화면을 독서 위치까지 내린다 */
+  function scrollToReader(){
+    if (mode !== 'book') return;
+    var top = reader.getBoundingClientRect().top + window.pageYOffset - 70;
+    window.scrollTo({top: top < 0 ? 0 : top, behavior: 'auto'});
+  }
+  if (linkPage){
+    go(linkPage, false);
+    scrollToReader();
+    setTimeout(scrollToReader, 120);
+    window.addEventListener('load', function(){ setTimeout(scrollToReader, 60); });
+  }
 
   /* tab links from the home page (#photos) */
   if (location.hash === '#photos'){ showTab('photos'); }
