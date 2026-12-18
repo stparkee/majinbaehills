@@ -20,9 +20,9 @@
 <meta property="og:description" content="NO MANUAL, NO WORK — 매뉴얼 없이는 착공하지 않습니다. 주택별 최종 시공매뉴얼 서가(고성편 전자책 109쪽 1호 완간)와 전자책·종이책 출판 준비 중인 「건축현장 숨은이야기」 연재, 8개 현장의 시공일기와 현장 영상, 건축주 직구매 추천 자재 57종.">
 <meta property="og:url" content="https://home.majinbaehills.com/">
 <meta property="og:image" content="https://home.majinbaehills.com/assets/cafe-showcase.jpg">
-<meta property="og:image:width" content="1660">
-<meta property="og:image:height" content="350">
-<meta property="og:image:alt" content="목재 외벽의 주택 외관, 서까래가 드러난 거실, 목조 창호로 마감한 다이닝 공간 — 3분할 시공 기록">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="506">
+<meta property="og:image:alt" content="박목수가 시공한 주택의 3분할 기록 — 목조주택 외관, 서까래가 드러난 거실·주방, 영상 스크린과 샹들리에가 있는 박목수 스튜디오">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="박목수의 건축여행 · 표준 건축가 · 명품주택">
 <meta name="twitter:description" content="NO MANUAL, NO WORK — 매뉴얼 없이는 착공하지 않습니다. 시공매뉴얼과 현장 영상, 정원 이야기.">
@@ -1199,12 +1199,13 @@
   .masthead{background:#0B0906; color:var(--board-ink); position:relative}
   .mast-photo{
     margin:0; position:relative; overflow:hidden;
-    background:#0E0B08; aspect-ratio:1660/350;
+    background:#0E0B08; aspect-ratio:2400/506;
   }
   .mast-photo img{
     display:block; width:100%; height:100%;
     object-fit:cover; object-position:center 50%;
   }
+  .mast-slides, .mast-dots{display:none}
   .mast-photo::after{
     content:""; position:absolute; inset:0; pointer-events:none;
     background:linear-gradient(180deg, rgba(11,9,6,.34) 0%, rgba(11,9,6,0) 46%, rgba(11,9,6,.55) 100%);
@@ -1213,12 +1214,13 @@
     position:absolute; left:0; right:0; bottom:0; z-index:2;
     display:flex; justify-content:space-between; align-items:flex-end;
     gap:.4rem 1.2rem; flex-wrap:wrap;
-    padding:.6rem clamp(1rem,4vw,2.4rem);
+    padding:.6rem clamp(1rem,4vw,2.4rem) 2.2rem;
     font-size:.66rem; letter-spacing:.03em;
     color:rgba(251,247,239,.82);
     text-shadow:0 1px 10px rgba(0,0,0,.75);
   }
   .mast-cap .cv-right{color:rgba(232,200,146,.92)}
+  .mast-cap .cv-mob{display:none}
 
   .mast-plate{
     position:relative; z-index:3;
@@ -1463,12 +1465,55 @@
     .strip-row{display:flex; overflow-x:auto; scroll-snap-type:x mandatory; gap:.6rem; padding-bottom:.6rem}
     .strip-row li{flex:0 0 46%; scroll-snap-align:start}
   }
+  /* 대문 반응형 — PC(769px~): 3분할 한 장 / 모바일(≤768px): 3장 순차 슬라이드 */
+  @media (max-width:768px){
+    .mast-photo{aspect-ratio:16/10}
+    .mast-photo .mast-pc{display:none}
+    .mast-slides{display:block; position:absolute; inset:0; z-index:1; touch-action:pan-y}
+    .mast-slide{
+      position:absolute; inset:0; width:100%; height:100%;
+      object-fit:cover; object-position:center 50%;
+      opacity:0; transform:scale(1.035);
+      transition:opacity .9s ease, transform 5.5s ease;
+      will-change:opacity;
+    }
+    .mast-slide.is-on{opacity:1; transform:scale(1)}
+    .mast-slide[data-slide="0"]{object-position:50% 46%}
+    .mast-slide[data-slide="1"]{object-position:50% 50%}
+    .mast-slide[data-slide="2"]{object-position:50% 44%}
+    .mast-photo::after{
+      z-index:2;
+      background:linear-gradient(180deg, rgba(11,9,6,.20) 0%, rgba(11,9,6,0) 38%, rgba(11,9,6,.62) 100%);
+    }
+    .mast-cap{z-index:3; padding:.45rem .9rem 2.05rem; font-size:.66rem; row-gap:.2rem}
+    .mast-cap .cv-long{display:none}
+    .mast-cap .cv-mob{display:inline}
+    .mast-dots{
+      display:flex; order:3; flex:0 0 100%;
+      justify-content:center; align-items:center; gap:.3rem;
+      margin-top:.2rem;
+    }
+    .mast-dot{
+      position:relative;
+      min-width:28px; height:28px; padding:0 .3rem;
+      display:grid; place-content:center;
+      border-radius:999px;
+      border:1px solid rgba(251,247,239,.4);
+      background:rgba(11,9,6,.42);
+      color:rgba(251,247,239,.82);
+      font-family:var(--mono); font-size:.6rem; letter-spacing:.02em;
+      line-height:1;
+      -webkit-tap-highlight-color:transparent;
+      transition:background-color .25s ease, color .25s ease, border-color .25s ease;
+    }
+    .mast-dot::before{content:""; position:absolute; inset:-8px; border-radius:999px}
+    .mast-dot.is-on{background:#E8C892; border-color:#E8C892; color:#241A10; font-weight:700}
+    .mast-dot:focus-visible{outline:2px solid #E8C892; outline-offset:2px}
+  }
   @media (max-width:560px){
     .navp.ext{grid-column:span 6; font-size:.72rem}
-    .mast-photo{aspect-ratio:4/3}
-    .mast-photo img{object-position:6% 50%}
-    .mast-cap{font-size:.6rem; padding:.45rem .9rem}
-    .mast-cap .cv-long{display:none}
+    .mast-cap{font-size:.6rem}
+    .mast-dot{min-width:26px; height:26px; font-size:.56rem}
   }
 
   /* ===================================================================
@@ -1794,11 +1839,25 @@
 
 <section class="masthead" aria-label="표준 건축가 · 명품주택 — 박목수의 건축여행">
   <figure class="mast-photo">
-    <img src="assets/cafe-showcase.jpg" width="1660" height="350" fetchpriority="high" decoding="async"
-         alt="박목수가 시공한 주택의 3분할 기록 — 목재 외벽이 겹겹이 이어진 주택 외관, 서까래가 드러난 거실과 주방, 목조 창호로 마감한 다이닝 공간.">
+    <img class="mast-pc" src="assets/cafe-showcase.jpg" width="2400" height="506" loading="lazy" fetchpriority="high" decoding="async"
+         alt="박목수가 시공한 주택의 3분할 기록 — 목조주택 외관, 서까래가 드러난 거실·주방, 영상 스크린과 샹들리에가 있는 박목수 스튜디오.">
+    <div class="mast-slides" role="group" aria-roledescription="carousel" aria-label="대문 사진 3장 순차 슬라이드">
+      <img class="mast-slide is-on" data-slide="0" src="assets/hero-1.webp" width="1200" height="816" loading="lazy" fetchpriority="high" decoding="async"
+           alt="목조주택 외관 — 목재 외벽과 큰 창, 발코니 난간이 햇볕을 받는 2층 주택.">
+      <img class="mast-slide" data-slide="1" src="assets/hero-2.webp" width="1180" height="832" loading="lazy" decoding="async"
+           alt="거실 서까래 — 서까래가 드러난 높은 천장 아래 식탁과 주방, 계단.">
+      <img class="mast-slide" data-slide="2" src="assets/hero-3.webp" width="1165" height="864" loading="lazy" decoding="async"
+           alt="박목수 스튜디오 — 샹들리에가 걸린 나무 벽면과 큰 영상 스크린, 악기와 긴 탁자가 있는 작업실.">
+    </div>
     <figcaption class="mast-cap">
-      <span class="cv-long">도판 01 · 목조주택 외관 / 거실 서까래 / 목조 창호</span>
+      <span class="cv-long">도판 01 · 목조주택 외관 / 거실 서까래 / 박목수 스튜디오</span>
+      <span class="cv-mob">도판 01 · 목조주택 외관</span>
       <span class="cv-right">표준 건축가 · 명품주택</span>
+      <div class="mast-dots" aria-label="대문 사진 선택">
+        <button type="button" class="mast-dot is-on" data-slide="0" aria-label="1번 사진 — 목조주택 외관" aria-current="true">1</button>
+        <button type="button" class="mast-dot" data-slide="1" aria-label="2번 사진 — 거실 서까래">2</button>
+        <button type="button" class="mast-dot" data-slide="2" aria-label="3번 사진 — 박목수 스튜디오">3</button>
+      </div>
     </figcaption>
   </figure>
   <div class="mast-plate">
@@ -2594,6 +2653,91 @@
   tabs.forEach(function(t){
     t.addEventListener('click', function(){ showView(t.dataset.view); });
   });
+
+  /* 대문 모바일 순차 슬라이드 (≤768px): 3장 자동 페이드 전환 + 점 탭 / 좌우 스와이프 */
+  (function(){
+    var mast = document.querySelector('.mast-photo');
+    if (!mast) return;
+    var slides = Array.prototype.slice.call(mast.querySelectorAll('.mast-slide'));
+    var dots = Array.prototype.slice.call(mast.querySelectorAll('.mast-dot'));
+    var capMob = mast.querySelector('.cv-mob');
+    var caps = ['도판 01 · 목조주택 외관', '도판 02 · 거실 서까래', '도판 03 · 박목수 스튜디오'];
+    if (slides.length < 2) return;
+    var mq = window.matchMedia('(max-width: 768px)');
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var idx = 0, timer = null;
+    var INTERVAL = 3500;
+
+    function render(){
+      slides.forEach(function(s, i){ s.classList.toggle('is-on', i === idx); });
+      dots.forEach(function(d, i){
+        var on = i === idx;
+        d.classList.toggle('is-on', on);
+        if (on) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
+      });
+      if (capMob) capMob.textContent = caps[idx] || '';
+    }
+    function stop(){ if (timer){ clearInterval(timer); timer = null; } }
+    function start(){
+      stop();
+      if (!mq.matches || reduce.matches || document.hidden) return;
+      timer = setInterval(function(){
+        idx = (idx + 1) % slides.length;
+        render();
+      }, INTERVAL);
+    }
+    function go(i){
+      idx = (i + slides.length) % slides.length;
+      render();
+      start();
+    }
+
+    dots.forEach(function(d){
+      d.addEventListener('click', function(){ go(parseInt(d.dataset.slide, 10) || 0); });
+    });
+
+    var startX = 0, startY = 0, tracking = false;
+    mast.addEventListener('touchstart', function(e){
+      if (!mq.matches || !e.touches || e.touches.length !== 1) return;
+      tracking = true;
+      startX = e.touches[0].clientX;
+      startY = e.touches[0].clientY;
+      stop();
+    }, {passive: true});
+    mast.addEventListener('touchend', function(e){
+      if (!tracking) return;
+      tracking = false;
+      var t = e.changedTouches && e.changedTouches[0];
+      if (t && mq.matches){
+        var dx = t.clientX - startX;
+        var dy = t.clientY - startY;
+        if (Math.abs(dx) > 36 && Math.abs(dx) > Math.abs(dy) * 1.2){
+          go(idx + (dx < 0 ? 1 : -1));
+          return;
+        }
+      }
+      start();
+    }, {passive: true});
+    mast.addEventListener('touchcancel', function(){ tracking = false; start(); }, {passive: true});
+
+    document.addEventListener('visibilitychange', function(){ if (document.hidden) stop(); else start(); });
+
+    function onMq(){ if (mq.matches){ render(); start(); } else { stop(); } }
+    if (mq.addEventListener) mq.addEventListener('change', onMq);
+    else if (mq.addListener) mq.addListener(onMq);
+    if (reduce.addEventListener) reduce.addEventListener('change', start);
+    else if (reduce.addListener) reduce.addListener(start);
+
+    if ('IntersectionObserver' in window){
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(en){ if (en.isIntersecting) start(); else stop(); });
+      }, {threshold: .2});
+      io.observe(mast);
+    } else {
+      start();
+    }
+    render();
+  })();
 
   /* checklist */
   var boxes = Array.prototype.slice.call(document.querySelectorAll('.q-list input[data-key]'));
