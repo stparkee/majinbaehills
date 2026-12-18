@@ -923,7 +923,8 @@
     var sm = localStorage.getItem('mjb.mode');
     if (sm === 'flow') startMode = 'flow';
     var st = localStorage.getItem('mjb.tab');
-    if (st === 'photos') startTab = 'photos';
+    /* ?page=N 으로 들어온 경우에는 전에 보던 탭이 '완공 사진'이었어도 책 화면을 연다 */
+    if (st === 'photos' && !linkPage) startTab = 'photos';
   }catch(e){}
   cur = startPage;
   paintChrome();
