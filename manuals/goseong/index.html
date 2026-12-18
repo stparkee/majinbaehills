@@ -246,7 +246,7 @@
     min-height:auto;
     padding:clamp(10px,2.2vw,22px);
   }
-  .stage figure{margin:0;width:100%;display:flex;align-items:center;justify-content:center;position:relative}
+  .stage figure{margin:0;width:100%;display:flex;align-items:center;justify-content:center;position:relative;perspective:1600px}
   .stage img{
     max-height:max(180px, calc(100vh - 250px));
     max-height:max(180px, calc(100dvh - 250px));
@@ -304,6 +304,21 @@
     color:#FBF7EF;background:rgba(0,0,0,.5);border-radius:4px;padding:1px 6px;
   }
   .reader.is-flow .stage{display:none}
+  .reader.is-flow .flow{display:flex}
+
+  /* page turn — 한 장씩 보기에서 방향에 맞춰 책장이 넘어가는 느낌 */
+  .stage img.turn-next{transform-origin:left center;animation:pageTurnNext .36s cubic-bezier(.2,.7,.25,1) both}
+  .stage img.turn-prev{transform-origin:right center;animation:pageTurnPrev .36s cubic-bezier(.2,.7,.25,1) both}
+  @keyframes pageTurnNext{
+    0%{opacity:.25;transform:translateX(7%) rotateY(-14deg) scale(.985)}
+    55%{opacity:1}
+    100%{opacity:1;transform:none}
+  }
+  @keyframes pageTurnPrev{
+    0%{opacity:.25;transform:translateX(-7%) rotateY(14deg) scale(.985)}
+    55%{opacity:1}
+    100%{opacity:1;transform:none}
+  }
 
   /* ---------- control bar ---------- */
   .bar{
@@ -432,6 +447,10 @@
     .bar-in{flex-direction:row;align-items:center;gap:16px}
     .bar-row{flex:1 1 auto}
     .bar-hint{display:none}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .stage img.turn-next,.stage img.turn-prev{animation:none}
   }
   @media (max-width:640px){
     .arrow{display:none}
@@ -766,20 +785,39 @@
     flowBuilt = true;
   }
 
+  function reducedMotion(){
+    return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  }
+
   function preload(p){
-    [p + 1, p + 2].forEach(function(n){
+    [p - 1, p + 1, p + 2].forEach(function(n){
       if (n >= 1 && n <= TOTAL){ var i = new Image(); i.src = src(n); }
     });
   }
 
-  function renderBook(){
+  var turnTimer = 0;
+  function clearTurn(){
+    pageImg.classList.remove('turn-next', 'turn-prev');
+  }
+  function playTurn(dir){
+    clearTurn();
+    if (!dir || reducedMotion()) return;
+    void pageImg.offsetWidth;
+    pageImg.classList.add(dir > 0 ? 'turn-next' : 'turn-prev');
+    clearTimeout(turnTimer);
+    turnTimer = setTimeout(clearTurn, 460);
+  }
+
+  function renderBook(dir){
     var going = cur;
     pageImg.classList.add('is-loading');
+    clearTurn();
     var probe = new Image();
     probe.onload = function(){
       if (going !== cur) return;
       pageImg.src = probe.src;
       pageImg.classList.remove('is-loading');
+      playTurn(dir);
     };
     probe.onerror = function(){
       pageImg.classList.remove('is-loading');
@@ -789,35 +827,54 @@
     preload(cur);
   }
 
-  function go(p, scroll){
+  var flowJumping = false, flowJumpTimer = 0;
+  function jumpFlow(p, smooth){
+    var fig = flow.children[p - 1];
+    if (!fig) return;
+    var s = !!smooth && !reducedMotion();
+    /* 고른 쪽을 연속 보기 창 가운데에 둔다 — 쪽 번호가 화면 가운데 쪽을 가리키는 계산과 맞춘다 */
+    var top = fig.offsetTop + fig.offsetHeight / 2 - flow.clientHeight / 2;
+    top = Math.max(0, Math.min(flow.scrollHeight - flow.clientHeight, top));
+    flowJumping = true;
+    clearTimeout(flowJumpTimer);
+    flowJumpTimer = setTimeout(function(){ flowJumping = false; }, s ? 1500 : 180);
+    if (flow.scrollTo) flow.scrollTo({top: top, behavior: s ? 'smooth' : 'auto'});
+    else flow.scrollTop = top;
+  }
+  flow.addEventListener('scrollend', function(){ flowJumping = false; });
+
+  function go(p, scroll, opts){
     p = Math.max(1, Math.min(TOTAL, p | 0));
+    var prev = cur;
     cur = p;
     paintChrome();
     if (mode === 'book'){
-      renderBook();
+      var dir = (opts && opts.noTurn) ? 0 : (p > prev ? 1 : p < prev ? -1 : 0);
+      renderBook(dir);
     } else {
       buildFlow();
-      var fig = flow.children[p - 1];
-      if (fig) fig.scrollIntoView({block: 'start', behavior: 'smooth'});
+      jumpFlow(p, true);
     }
-    if (scroll && mode === 'book'){
+    if (scroll){
       var top = reader.getBoundingClientRect().top + window.pageYOffset - 70;
-      window.scrollTo({top: top, behavior: 'smooth'});
+      window.scrollTo({top: top < 0 ? 0 : top, behavior: reducedMotion() ? 'auto' : 'smooth'});
     }
   }
 
   function setMode(m){
     mode = m;
     reader.classList.toggle('is-flow', m === 'flow');
+    flow.classList.toggle('is-on', m === 'flow');
     modeBtn.setAttribute('aria-pressed', m === 'flow' ? 'true' : 'false');
     modeBtn.textContent = m === 'flow' ? '한 장씩 보기' : '연속 보기';
     try{ localStorage.setItem('mjb.mode', m); }catch(e){}
     if (m === 'flow'){
       buildFlow();
-      var fig = flow.children[cur - 1];
-      if (fig) fig.scrollIntoView({block: 'start'});
+      jumpFlow(cur, false);
+      var rtop = reader.getBoundingClientRect().top + window.pageYOffset - 70;
+      window.scrollTo({top: rtop < 0 ? 0 : rtop, behavior: reducedMotion() ? 'auto' : 'smooth'});
     } else {
-      renderBook();
+      renderBook(0);
     }
   }
 
@@ -825,7 +882,7 @@
   nextBtn.addEventListener('click', function(){ if (cur < TOTAL) go(cur + 1); });
   if (prevBtn2) prevBtn2.addEventListener('click', function(){ if (cur > 1) go(cur - 1); });
   if (nextBtn2) nextBtn2.addEventListener('click', function(){ if (cur < TOTAL) go(cur + 1); });
-  slider.addEventListener('input', function(){ go(parseInt(slider.value, 10) || 1); });
+  slider.addEventListener('input', function(){ go(parseInt(slider.value, 10) || 1, false, {noTurn: true}); });
   jumpForm.addEventListener('submit', function(e){
     e.preventDefault();
     var v = parseInt(jumpNo.value, 10);
@@ -870,7 +927,6 @@
 
   /* ---------- swipe ---------- */
   var sx = 0, sy = 0, tracking = false;
-  var surface = mode === 'flow' ? flow : stage;
   function startSwipe(e){
     if (e.touches.length !== 1) { tracking = false; return; }
     sx = e.touches[0].clientX; sy = e.touches[0].clientY; tracking = true;
@@ -891,7 +947,7 @@
 
   /* ---------- flow scroll → page number ---------- */
   flow.addEventListener('scroll', function(){
-    if (mode !== 'flow') return;
+    if (mode !== 'flow' || flowJumping) return;
     var mid = flow.scrollTop + flow.clientHeight / 2;
     var best = cur, bestD = Infinity;
     for (var i = 0; i < flow.children.length; i++){
@@ -928,7 +984,7 @@
   }catch(e){}
   cur = startPage;
   paintChrome();
-  if (startMode === 'flow'){ setMode('flow'); } else { renderBook(); }
+  if (startMode === 'flow'){ setMode('flow'); } else { renderBook(0); }
   if (startTab === 'photos'){ showTab('photos'); }
 
   /* 링크로 지정한 쪽이 있으면 그 쪽으로 이동하고 화면을 독서 위치까지 내린다 */
