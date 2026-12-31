@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f274a">
+<title>건축현장 숨은 이야기 · 플립북 미리보기</title>
+<meta name="description" content="「건축현장 숨은 이야기」 전자책 1차 시안(12쪽) 인터랙티브 3D 플립북 뷰어 미리보기">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F274A'/%3E%3Cpath d='M6 8h9a3 3 0 013 3v13H9a3 3 0 01-3-3V8zm20 0h-9a3 3 0 00-3 3v13h9a3 3 0 003-3V8z' fill='%23C89B54'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="pages/p01.webp">
+<link rel="preload" as="image" href="pages/p02.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app" id="app" data-mode="spread" data-view="0">
+
+  <!-- ── 상단 바 ─────────────────────────────── -->
+  <header class="topbar" id="topbar">
+    <div class="brand">
+      <span class="kicker">NO MANUAL, NO WORK. · 전자책 시안 v1 · A5 12쪽</span>
+      <h1 class="title">건축현장 <b>숨은 이야기</b></h1>
+    </div>
+
+    <div class="pager" id="pager" aria-live="polite" aria-atomic="true">
+      <span class="pager-main" id="pageText">1 / 12</span>
+      <span class="pager-sub" id="pageLabel">앞표지</span>
+    </div>
+
+    <nav class="toolbar" aria-label="뷰어 도구">
+      <button type="button" class="tool" id="btnToc" title="목차로 이동 (7쪽)" aria-label="목차로 이동 (7쪽)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h11"/><circle cx="19.5" cy="18" r="1" fill="currentColor" stroke="none"/></svg>
+        <span>목차</span><em>7p</em>
+      </button>
+      <button type="button" class="tool" id="btnGrid" title="전체 페이지 썸네일 (G)" aria-label="전체 페이지 썸네일 열기">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.2"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.2"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.2"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.2"/></svg>
+        <span>전체 페이지</span>
+      </button>
+      <button type="button" class="tool" id="btnZoom" title="확대 / 축소" aria-label="확대 축소">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.4-4.4M10.5 7.6v5.8M7.6 10.5h5.8"/></svg>
+        <span id="zoomText">확대 100%</span>
+      </button>
+      <a class="tool" id="btnPdf" href="hidden-stories-ebook-v1.pdf" download="건축현장-숨은-이야기-전자책-시안-v1.pdf" title="PDF 다운로드" aria-label="PDF 다운로드">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11m0 0l-4.2-4.2M12 14l4.2-4.2"/><path d="M4 16.5v2.5a2 2 0 002 2h12a2 2 0 002-2v-2.5"/></svg>
+        <span>PDF 다운로드</span>
+      </a>
+      <button type="button" class="tool" id="btnFull" title="전체화면" aria-label="전체화면" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5V4h5.5M20 9.5V4h-5.5M4 14.5V20h5.5M20 14.5V20h-5.5"/></svg>
+        <span id="fullText">전체화면</span>
+      </button>
+      <button type="button" class="tool" id="btnSound" title="페이지 넘김 소리 켜기 / 끄기" aria-label="페이지 넘김 소리" aria-pressed="true">
+        <svg class="ico-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.6L12 18V6L7.6 9.5H4z"/><path d="M15.6 9a4.4 4.4 0 010 6M18.2 6.5a8 8 0 010 11"/></svg>
+        <svg class="ico-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.6L12 18V6L7.6 9.5H4z"/><path d="M16 9.5l4.5 5M20.5 9.5l-4.5 5"/></svg>
+        <span id="soundText">소리 켜짐</span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ── 책 무대 ─────────────────────────────── -->
+  <main class="viewport" id="viewport">
+    <div class="stage desk-only" id="stage">
+      <div class="book-wrap" id="bookWrap">
+        <div class="book-shadow" aria-hidden="true"></div>
+        <div class="book-stage" id="bookStage" data-view="0">
+          <div class="book" id="book" aria-label="건축현장 숨은 이야기 책장"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="m-wrap" id="mWrap">
+      <div class="m-book" id="mBook" aria-label="건축현장 숨은 이야기 페이지"></div>
+    </div>
+  </main>
+
+  <!-- 좌우 화살표 (PC) -->
+  <button type="button" class="side-arrow left" id="arrowPrev" aria-label="이전 쪽" title="이전 쪽 (←)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg>
+  </button>
+  <button type="button" class="side-arrow right" id="arrowNext" aria-label="다음 쪽" title="다음 쪽 (→)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 5.5L16 12l-6.5 6.5"/></svg>
+  </button>
+
+  <!-- ── 하단 바 ─────────────────────────────── -->
+  <footer class="bottombar" id="bottombar">
+    <button type="button" class="navbtn" id="btnPrev" aria-label="이전 쪽">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg>
+      <span>이전</span>
+    </button>
+
+    <div class="scrub">
+      <div class="scrub-meta">
+        <span id="sliderInfo">1쪽 · 앞표지</span>
+        <span class="scrub-hint" id="scrubHint">← → 키 · 페이지 클릭으로 넘기기 · 드래그로 이동</span>
+      </div>
+      <input type="range" id="slider" min="1" max="12" step="1" value="1" aria-label="쪽 선택 (1~12쪽)">
+      <div class="ticks" id="ticks" aria-hidden="true"></div>
+    </div>
+
+    <button type="button" class="navbtn" id="btnNext" aria-label="다음 쪽">
+      <span>다음</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 5.5L16 12l-6.5 6.5"/></svg>
+    </button>
+  </footer>
+
+  <!-- ── 썸네일 서랍 ─────────────────────────── -->
+  <div class="backdrop" id="backdrop" aria-hidden="true"></div>
+  <aside class="drawer" id="drawer" aria-label="전체 페이지 썸네일" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <span class="kicker">CONTENTS · 12 PAGES</span>
+        <h2>전체 페이지 <small>12쪽</small></h2>
+      </div>
+      <button type="button" class="close" id="btnCloseDrawer" aria-label="닫기" title="닫기 (Esc)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="thumbs" id="thumbs"></div>
+    <div class="drawer-foot">건축현장 숨은 이야기 · 박승태(박목수) · <b>majinbaehills.com</b></div>
+  </aside>
+
+</div>
+
+<noscript><p style="padding:24px;color:#eee">이 미리보기는 JavaScript가 켜져 있어야 페이지를 넘길 수 있습니다.</p></noscript>
+<script src="flipbook.js"></script>
+</body>
+</html>
